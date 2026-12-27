@@ -1,7 +1,7 @@
 {
   "slug": "portugal-lisbon",
   "repo_dir": "",
-  "registry_count": 1563,
+  "registry_count": 2016,
   "org": {
     "id": "org:portugal-lisbon",
     "name": "Câmara Municipal de Lisboa",
@@ -53,6 +53,12 @@
   },
   "symbol": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-1 -1 14 14\" fill=\"#ffffff\" data-forma=\"1\"><style>\n    @media(prefers-reduced-motion:no-preference){\n      svg[data-forma] > g > path{animation:spawn .64s cubic-bezier(.36,.05,.16,1) both}\n      svg[data-forma] > g > circle{animation:seed .74s ease both}\n      \n    }\n    @keyframes spawn{0%,12%{clip-path:circle(0% at var(--x) var(--y))}100%{clip-path:circle(125% at var(--x) var(--y))}}\n    @keyframes seed{0%,85%,100%{opacity:0}12%,45%{opacity:1}}\n    \n  </style><g transform=\"rotate(0 6 6)\"><circle cx=\"3.125\" cy=\"6.5\" r=\".32\" opacity=\"0\" style=\"animation-delay:0ms\"/><path data-seed=\"3.125 6.5\" style=\"--x:29.464285714285715%;--y:53.57142857142857%;animation-delay:0ms\" d=\"M2.25 0.5H4V6.5H2.25Z\"/></g><g transform=\"rotate(0 6 6)\"><circle cx=\"8.875\" cy=\"6.5\" r=\".32\" opacity=\"0\" style=\"animation-delay:85ms\"/><path data-seed=\"8.875 6.5\" style=\"--x:70.53571428571429%;--y:53.57142857142857%;animation-delay:85ms\" d=\"M8 0.5H9.75V6.5H8Z\"/></g><g transform=\"rotate(0 6 6)\"><circle cx=\"6\" cy=\"4.5\" r=\".32\" opacity=\"0\" style=\"animation-delay:170ms\"/><path data-seed=\"6 4.5\" style=\"--x:50%;--y:39.285714285714285%;animation-delay:170ms\" d=\"M4 1.25Q6 5.5 8 1.25V3Q6 7 4 3Z\"/></g><g transform=\"rotate(0 6 6)\"><circle cx=\"6\" cy=\"8\" r=\".32\" opacity=\"0\" style=\"animation-delay:255ms\"/><path data-seed=\"6 8\" style=\"--x:50%;--y:64.28571428571429%;animation-delay:255ms\" d=\"M0 7.25H12V8.75H0Z\"/></g><g transform=\"rotate(0 6 6)\"><circle cx=\"6\" cy=\"11\" r=\".32\" opacity=\"0\" style=\"animation-delay:340ms\"/><path data-seed=\"6 11\" style=\"--x:50%;--y:85.71428571428571%;animation-delay:340ms\" d=\"M0 10.25Q3 9 6 10.25Q9 11.5 12 10.25V11.5Q9 12.75 6 11.5Q3 10.25 0 11.5Z\"/></g></svg>",
   "translations": {
+    "en": {
+      "Comissão Europeia e EIC lançam concurso de 50 milhões para descarbonização urbana": "European Commission and EIC launch €50 million call for urban decarbonisation",
+      "A Missão Cidades e o Conselho Europeu de Inovação abriram um desafio de 50 milhões de euros para startups e PME. Os candidatos são incentivados a obter uma carta de intenções de uma cidade da Missão.": "The Cities Mission and the European Innovation Council have opened a €50 million challenge for startups and SMEs. Applicants are encouraged to get a letter of intent from a Mission city.",
+      "Lisboa, cidade da Missão, pode receber pedidos de cartas de intenção de startups com soluções de energia, edifícios e transportes públicos, ligando-as ao seu contrato climático para 2030.": "Lisbon, a Mission city, can receive requests for letters of intent from startups with solutions in energy, buildings and public transport, linking them to its climate contract for 2030.",
+      "Startups candidatas ao concurso podem pedir a Lisboa cartas de intenção para testar soluções na cidade.": "Startups applying to the call can ask Lisbon for letters of intent to test solutions in the city."
+    },
     "pt": {
       "The municipality of Lisbon runs the city's public services through municipal directorates, municipal companies and twenty-four parish councils. It operates open data, flood drainage, public housing, transit and innovation platforms across the Portuguese capital. This map links outside changes to the parts of the municipality they touch. It is an independent map from public pages. The municipality did not make it or check it.": "O município de Lisboa gere os serviços públicos da cidade através de direções municipais, empresas municipais e vinte e quatro juntas de freguesia. Opera plataformas de dados abertos, drenagem de cheias, habitação pública, transportes e inovação na capital portuguesa. Este mapa liga mudanças externas às partes do município que elas afetam. É um mapa independente elaborado a partir de páginas públicas. O município não o elaborou nem o validou.",
       "Housing pressure remains acute as asking rents jumped 76% in five years and deregistered Alojamento Local units have not returned to long-term leases, pushing the city to expand GEBALIS and traditional-neighbourhood programmes.": "A pressão habitacional mantém-se aguda com as rendas pedidas a subir 76% em cinco anos e os alojamentos locais cancelados sem regressar ao arrendamento de longa duração, levando a cidade a reforçar a GEBALIS e programas nos bairros históricos.",
@@ -2357,7 +2363,14 @@
       "canonical_summary": "AI-powered traffic signals prioritize transit and broadcast countdowns, improving travel times and reliability",
       "collection_label": null,
       "metric1": 8,
-      "adjacent_neighbors": []
+      "adjacent_neighbors": [
+        {
+          "tech_id": "tech:accessible-tourism-assistants-0df84470-ed7c-490d-b4b0-d6632cf43c8f",
+          "title": "Accessible Tourism Assistants",
+          "summary": "AI assistants personalizing travel for disabled individuals with detailed accessibility data",
+          "score": 0.640088
+        }
+      ]
     },
     {
       "tech_id": "tech:carbon-accounting-platforms-11b64d93-4646-458d-8294-ded665a2dc85",
@@ -2516,22 +2529,22 @@
       "metric1": 9,
       "adjacent_neighbors": [
         {
-          "tech_id": "tech:physical-ai-650bab47-c489-4705-9a42-5709b8137006",
-          "title": "Physical AI",
-          "summary": "AI systems interacting with the physical world, integrating robotics and material science",
-          "score": 0.677797
-        },
-        {
-          "tech_id": "tech:quantum-optics-deb0864a-65b2-4516-a899-429727e3d98b",
-          "title": "Quantum Optics",
-          "summary": "Manipulating light's quantum properties for sensing, secure communication, and computing",
-          "score": 0.656061
-        },
-        {
           "tech_id": "tech:information-operations-cognitive-security-platforms-bad67245-7652-41ff-89f3-0e055845f193",
           "title": "Information Operations & Cognitive Security Platforms",
           "summary": "Detects coordinated influence campaigns and designs counter-messaging strategies across media channels",
           "score": 0.710874
+        },
+        {
+          "tech_id": "tech:autonomous-threat-detection-7667681f-4aaa-4735-9e1d-28311880b31a",
+          "title": "Autonomous Threat Detection",
+          "summary": "AI analyzes sensor data for proactive threat identification and response across domains",
+          "score": 0.692652
+        },
+        {
+          "tech_id": "tech:emergency-response-civil-defense-33adc614-fa86-4950-8788-3c930dfbcbdc",
+          "title": "Emergency Response & Civil Defense",
+          "summary": "Robotics & AI for disaster prediction, survivor location, and hazardous zone operations",
+          "score": 0.672729
         }
       ]
     },
@@ -2897,6 +2910,12 @@
           "title": "Digital Destination Twins",
           "summary": "Virtual destination replicas simulating tourist flows for optimized visitor management",
           "score": 0.718673
+        },
+        {
+          "tech_id": "tech:synthetic-travel-data-generation-942b3de3-4a5c-478e-8b28-3fd4b0cf29a2",
+          "title": "Synthetic Travel Data Generation",
+          "summary": "AI-generated travel data mimicking real patterns while ensuring privacy",
+          "score": 0.704159
         }
       ]
     },
@@ -3819,6 +3838,33 @@
       "grounding": "verified",
       "grounding_rationale": "Exact verbatim quote extracted from live public article.",
       "grounding_override": null
+    },
+    {
+      "id": "sig-20261213-comiss-o-europeia-e-eic-lan-am-concurso-de-50-mi",
+      "pocket": "events",
+      "title": "Comissão Europeia e EIC lançam concurso de 50 milhões para descarbonização urbana",
+      "summary": "A Missão Cidades e o Conselho Europeu de Inovação abriram um desafio de 50 milhões de euros para startups e PME. Os candidatos são incentivados a obter uma carta de intenções de uma cidade da Missão.",
+      "observed_at": "2026-12-13",
+      "tech_ids": [],
+      "target_node_ids": [
+        "lis-ctx-eu-climate-2030",
+        "lis-off-carris"
+      ],
+      "sources": [
+        {
+          "url": "https://research-and-innovation.ec.europa.eu/news/all-research-and-innovation-news/eu-cities-mission-and-eic-eur-50-million-accelerate-urban-decarbonisation-2026-12-14_en",
+          "title": "European Commission Climate & Innovation: EU Cities Mission and EIC: EUR 50 million to accelerate urban decarbonisation",
+          "excerpt": "To facilitate the deployment of these solutions at scale, applicants are strongly encouraged to engage with at least one of the Mission cities and include a letter of intent from the city in their proposal.",
+          "shows": "EU Cities Mission and EIC: EUR 50 million to accelerate urban decarbonisation - Research and innovation Skip to main",
+          "reachability": "reachable",
+          "evidence_seen": true,
+          "verdict": "supports",
+          "checked_at": "2026-12-27T04:51:07.540Z"
+        }
+      ],
+      "grounding": "verified",
+      "grounding_rationale": "The quote was found on the page on 2026-12-27. Source: European Commission Climate & Innovation, from the watchlist \"Urban climate adaptation, flood infrastructure and renewable energy\".",
+      "grounding_override": null
     }
   ],
   "themes": [
@@ -4076,7 +4122,7 @@
       "added_at": "2026-12-26"
     }
   ],
-  "built_at": "2026-12-26T21:25:04.616Z",
+  "built_at": "2026-12-27T05:05:43.735Z",
   "implications": [
     {
       "id": "imp-20260228-unicorn-factory-ft-24th",
@@ -4680,6 +4726,26 @@
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
+    },
+    {
+      "id": "imp-20261213-comiss-o-europeia-e-eic-lan-am-concurso-de-50-mi",
+      "signal_id": "sig-20261213-comiss-o-europeia-e-eic-lan-am-concurso-de-50-mi",
+      "challenge_id": "chg-heat-climate-2030",
+      "target_node_ids": [
+        "lis-ctx-eu-climate-2030",
+        "lis-off-carris"
+      ],
+      "direction": "opportunity",
+      "impact_summary": "Lisboa, cidade da Missão, pode receber pedidos de cartas de intenção de startups com soluções de energia, edifícios e transportes públicos, ligando-as ao seu contrato climático para 2030.",
+      "changes": [
+        {
+          "node_id": "lis-ctx-eu-climate-2030",
+          "change": "Startups candidatas ao concurso podem pedir a Lisboa cartas de intenção para testar soluções na cidade."
+        }
+      ],
+      "time_horizon": "0-12m",
+      "confidence": "medium",
+      "status": "accepted"
     }
   ],
   "briefs": [],
@@ -4689,7 +4755,7 @@
   "audit": [],
   "gaps": {
     "org_id": "org:portugal-lisbon",
-    "checked_at": "2026-12-26T21:25:04.510Z",
+    "checked_at": "2026-12-27T05:05:43.639Z",
     "gaps": [
       {
         "kind": "stale_high_relevance_tech",
@@ -4948,93 +5014,6 @@
         }
       ]
     },
-    "tech:floating-homes-for-climate-adaptation-b9dd4261-0b12-4b5d-9032-5978aaf93f0a": {
-      "level": 8,
-      "explainer": "floating-homes-for-climate-adaptation",
-      "explainer_text": {
-        "headline": "A buoyant base lets the home ride up on a flood that would fill a fixed house.",
-        "caption": "The home stays anchored while it rises and falls with the water, one way for cities to adapt to flood risk and rising seas."
-      },
-      "description": [
-        "Floating homes represent an emerging strategy for urban adaptation to climate change, specifically addressing rising sea levels and increased flood risks. These structures are anchored but designed to float, allowing them to rise and fall with fluctuating water levels. This design inherently enhances urban resilience and offers a novel model for sustainable living, potentially enabling multifunctional use of waterfront spaces.",
-        "The Netherlands is a pioneer in this field, with projects like Amsterdam's Schoonschip demonstrating the viability of floating communities. These homes are typically constructed using conventional materials like timber and steel, and often integrate energy-efficient technologies such as solar panels and heat pumps. Firms like Waterstudio are actively designing various floating structures, including homes, offices, and schools.",
-        "Despite progress, challenges remain, particularly concerning the integration of infrastructure and the long-term effects of severe weather events. Nevertheless, floating homes align with broader climate adaptation goals and are attracting global interest, suggesting a potential future for urban development in flood-prone regions."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1994-09-20",
-          "event": "US patent 5,347,949 'Landlocked floating house' (filed 1993-11-08) describes a factory-built house on piers with a foam float underneath, so it floats in floodwater and is held by telescoping piers.",
-          "confidence": "low",
-          "source": {
-            "url": "https://patents.google.com/patent/US5347949",
-            "title": "US5347949A - Landlocked floating house"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1998",
-          "event": "Dura Vermeer, Factor Architecten and Boiten began designing floating and amphibious flood-adaptive houses for Maasbommel on the Maas.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://climate-adapt.eea.europa.eu/en/metadata/case-studies/amphibious-housing-in-maasbommel-the-netherlands",
-            "title": "Amphibious housing in Maasbommel, the Netherlands"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2004-05-07",
-          "event": "Dura Vermeer's Maasbommel houses were built as full units: wood on a hollow concrete base, tied to mooring posts with sliding rings and flexible utility pipes, so they rise with floodwater. The first residents were about to move in.",
-          "confidence": "low",
-          "source": {
-            "url": "https://www.nbcnews.com/id/wbna4852739",
-            "title": "These homes are built for climate change (AP, 2004-05-07)"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2005",
-          "event": "Maasbommel: 14 floating and 32 amphibious houses completed and occupied beside the Maas as a Dutch government flood-adaptation experiment.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://climate-adapt.eea.europa.eu/en/metadata/case-studies/amphibious-housing-in-maasbommel-the-netherlands",
-            "title": "Amphibious housing in Maasbommel, the Netherlands"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2005",
-          "event": "Maasbommel houses were sold to buyers at about 320,000 euros each with a 15-year guarantee on floating ability.",
-          "confidence": "low",
-          "source": {
-            "url": "https://climate-adapt.eea.europa.eu/en/metadata/case-studies/amphibious-housing-in-maasbommel-the-netherlands",
-            "title": "Amphibious housing in Maasbommel, the Netherlands"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2023,
-          "statement": "Floating ocean cities provide a potential solution to rising sea levels and scarce available land.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Floating Cities",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-668"
-        },
-        {
-          "year": 2024,
-          "statement": "The Institute for Economics and Peace predicts that by 2050, more than 1 billion people may have to deal with inadequate infrastructure due to sea-level rise.",
-          "verdict": null,
-          "about": {
-            "title": "Floating Cities",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-366"
-        }
-      ]
-    },
     "tech:information-operations-cognitive-security-platforms-bad67245-7652-41ff-89f3-0e055845f193": {
       "level": 5,
       "explainer": "information-operations-cognitive-security-platforms",
@@ -5097,63 +5076,6 @@
             "url": "https://news.mit.edu/2021/artificial-intelligence-system-could-help-counter-spread-disinformation-0527",
             "title": "Artificial intelligence system could help counter the spread of disinformation"
           }
-        }
-      ]
-    },
-    "tech:integrated-autonomous-energy-grid-2d1b0b13-9e8e-4386-b10e-6f3f9519a8e0": {
-      "level": 7,
-      "explainer": "integrated-autonomous-energy-grid",
-      "explainer_text": {
-        "headline": "An AI forecasts supply and demand, then decides where each surge of solar and wind power goes.",
-        "caption": "Storage and flexible demand can absorb swings in renewable output and help keep the city grid balanced."
-      },
-      "description": [
-        "An integrated autonomous energy grid integrates renewable generation, storage, EVs and demand response into one intelligently managed network. It relies on a network of sensors and smart meters that feed an AI system, which analyses data in real time. AI and machine learning predict supply and demand and optimize energy flows in real time. The grid integrates solar and wind with traditional infrastructure and dynamically adjusts to fluctuations in production and consumption. It can predict renewable generation from weather forecasts and optimize when storage charges and discharges, and these predictive capabilities let the grid anticipate future energy needs.",
-        "The technology addresses solar and wind intermittency, the complexity of distributed resources, real-time balancing and grid stability. Energy demand will rise with urbanisation, which strains existing infrastructure. Such a grid could enable high renewable penetration, reduce energy costs, improve resilience and let communities manage their own energy. It also reduces carbon emissions and increases the energy independence and resilience of cities.",
-        "Applications include smart city energy systems, microgrids that operate independently, and community solar and storage integration. As of 2026, utilities and technology companies are developing and deploying these systems. Challenges include cybersecurity, regulatory approval for automated control, integration with legacy systems and the reliability of AI decisions."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "2017-10",
-          "event": "NREL researchers published the Autonomous Energy Grids concept: self-optimizing, self-healing cells that coordinate variable generation, storage and controllable loads using real-time data.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.osti.gov/biblio/1399662",
-            "title": "Autonomous Energy Grids: Preprint"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2018",
-          "event": "NREL and Heila Technologies ran NREL autonomous-grid control algorithms on Heila controllers at the Stone Edge Farm microgrid. 20 of its assets acted together as a virtual power plant. The authors call it a small demonstration.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://spectrum.ieee.org/tomorrows-power-grid-will-be-autonomous",
-            "title": "Tomorrow's Power Grid Will Be Autonomous"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2020-04",
-          "event": "NREL and Holy Cross Energy ran autonomous energy grid control software in the first houses of Basalt Vista, Colorado. Each home has rooftop solar, a battery and an EV charger. The first family had moved in during 2019.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://federallabs.org/communications/federal-lab-news/with-nrel-technology,-every-home-can-be-its-own-power-plant",
-            "title": "With NREL technology, every home can be its own power plant"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2023,
-          "statement": "To implement this on a large scale, however, the grid must also transition from a unidirectional power flow model — from large power plants to consumers — to a “smart grid” that supports bi-directional flows from diverse sources and locations.",
-          "verdict": "faded",
-          "about": {
-            "title": "Smart grids and distributed energy",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/a16z-big-ideas-2024-002"
         }
       ]
     },
@@ -5326,195 +5248,6 @@
         }
       ]
     },
-    "tech:virtual-telepresence-tourism-355f3a70-e684-4823-9326-74364c4778d6": {
-      "level": 6,
-      "explainer": "virtual-telepresence-tourism",
-      "explainer_text": {
-        "headline": "A telepresence robot lets a visitor look around and move through a site without travelling there.",
-        "caption": "Piloted at archaeological sites, this kind of remote visit can widen access and help preserve fragile places."
-      },
-      "description": [
-        "Virtual and telepresence tourism merges immersive technologies for remote destination experiences. It combines VR headsets, 360° video, volumetric capture, and remotely controllable telepresence robots. High-bandwidth internet, spatial audio, and haptic feedback are crucial, with photogrammetry and LiDAR creating digital twins. Machine learning improves image quality and reduces latency.",
-        "This technology addresses overtourism, environmental impact, and accessibility barriers. It allows destinations to manage visitor capacity while generating revenue and cultural engagement. Museums, heritage sites, and natural parks can offer virtual access, preserving fragile environments and democratizing travel for diverse groups. Economic models are shifting towards subscriptions and premium virtual experiences.",
-        "Early adoption includes VR museum tours and 360° destination experiences. Telepresence robots are piloted at archaeological sites, and hotels offer virtual tours. The pandemic accelerated adoption, leading to virtual safaris and festival recreations. Future evolution points to interactive, social virtual tourism and hybrid experiences complementing physical travel."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "1961-01-10",
-          "event": "Heilig files US patent 3,050,870 'Sensorama Simulator' (granted 1962-08-28). It describes apparatus that stimulates the senses to simulate an actual experience such as a ride.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://patents.google.com/patent/US3050870A/en",
-            "title": "US3050870A - Sensorama Simulator"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1962",
-          "event": "Heilig builds a working Sensorama prototype and makes five short films for it, including a ride through Brooklyn (motorcycle in some accounts). It gives a stereoscopic view, wind, vibration and smell of a real place.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Sensorama",
-            "title": "Sensorama"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "1979-03",
-          "event": "MIT Architecture Machine Group's Aspen Movie Map, a laserdisc lab system for a virtual street-level tour of a real city, had its first version operational. The filming was done in fall 1978.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Aspen_Movie_Map",
-            "title": "Aspen Movie Map"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "1997-05",
-          "event": "The tour-guide robot RHINO runs six days in the Deutsches Museum Bonn. Web users control the robot remotely and get a 'virtual telepresence' in the museum.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.cs.cmu.edu/~thrun/movies/papers/thrun.tourguide.html",
-            "title": "Experiences with an Interactive Museum Tour-Guide Robot"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2024,
-          "statement": "Travel is no longer just about going to a physical destination.",
-          "verdict": null,
-          "about": {
-            "title": "Pre-Experiencing Through Virtual Tourism",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-655"
-        }
-      ]
-    },
-    "tech:tourism-risk-intelligence-platforms-cbeb3713-fbba-4ef5-9cad-8ffb5cf8646f": {
-      "level": 8,
-      "explainer": "tourism-risk-intelligence-platforms",
-      "explainer_text": {
-        "headline": "Health, climate and geopolitical data become a live risk assessment for each location.",
-        "caption": "Travel teams can reroute a trip as a threat develops, without waiting for an infrequent government advisory."
-      },
-      "description": [
-        "These platforms integrate geospatial analytics, real-time data aggregation, and predictive modeling to assess travel risks. They combine diverse data streams, including health, climate, and geopolitical information, using machine learning and natural language processing to generate dynamic threat assessments. The systems provide location-specific, real-time risk evaluations, addressing the limitations of traditional, infrequent government advisories.",
-        "Industry players like tour operators, travel management companies, and corporate travel departments use these platforms for proactive risk mitigation, such as rerouting itineraries or triggering evacuation protocols. Travel insurers also leverage them for coverage adjustments, while individual travelers can make more informed decisions. Early adoption has shown value in managing complex itineraries and responding to crises, with a trend towards personalized risk assessments based on traveler profiles.",
-        "As the technology matures, integration with mobile connectivity allows for real-time threat notifications, enhancing traveler safety. While prototypes are operational, widespread commercial deployment across all segments of the tourism industry is still developing, indicating a TRL of 7."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "2000-07-19",
-          "event": "iJET Travel Intelligence filed US patent application 09/619,245 for a system that collects outside data, filters it for travel relevance, applies rules tied to each traveler's profile and delivers reports. It was granted as US 6,842,737 in January 2005.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://patents.google.com/patent/US6842737B1/en",
-            "title": "US6842737B1 - Travel information method and associated system"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2001-03-13",
-          "event": "iJET Travel Intelligence signed Prudential Securities as its first corporate customer, covering 14,000 employees. It launched WorldcuePRO on 2001-04-04 with Worldspan as the other launch customer.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://newsoutlines.blogspot.com/2001/03/ijet-will-provide-travel-intelligence.html",
-            "title": "iJET Will Provide Travel Intelligence Services to Prudential Securities"
-          }
-        }
-      ]
-    },
-    "tech:accessible-tourism-assistants-0df84470-ed7c-490d-b4b0-d6632cf43c8f": {
-      "level": 7,
-      "explainer": "accessible-tourism-assistants",
-      "explainer_text": {
-        "headline": "The assistant matches places and routes to a traveler’s needs, then reroutes when something is disrupted.",
-        "caption": "Travelers with disabilities get support from research to real-time navigation, with more independence."
-      },
-      "description": [
-        "AI tools that personalize travel planning and navigation for travelers with disabilities, integrating AI, geospatial mapping, and assistive technologies. These systems combine computer vision, NLP, and machine learning to analyze accessibility features and user needs, creating detailed maps of accessible routes and venues. They address the significant barriers faced by travelers with disabilities, offering end-to-end journey support from research to real-time navigation.",
-        "These assistants fill a critical gap in the travel industry, which has historically underserved the global population with disabilities. Traditional resources lack the granular, reliable accessibility information needed for confident travel planning. The technology provides real-time alerts for disruptions and dynamic rerouting, enhancing user independence and safety. For tourism operators, it offers a competitive advantage by enabling better preparation for guests with specific needs.",
-        "Early implementations are seen in major cities and tourism hubs, with collaborations between governments and advocacy groups. Transportation networks and booking platforms are incorporating accessibility routing and filters. The technology shows promise with augmented reality for complex environments. As awareness of inclusive tourism grows, investment is increasing, pointing towards a future where accessibility data is as fundamental as pricing and availability."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "2010-12",
-          "event": "Simon Darcy (UTS) surveyed 566 people with disabilities. He found that the type of disability and the level of support needs determine which accessibility criteria and information formats a traveler needs. This is the principle behind detailed, personalized accessibility information.",
-          "confidence": "low",
-          "source": {
-            "url": "https://opus.lib.uts.edu.au/handle/10453/13991",
-            "title": "Inherent complexity: Disability, accessible tourism and accommodation information preferences"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "2011-03",
-          "event": "Buhalis and Michopoulou drew on 16 focus groups to propose ICT with profiling and personalisation. With it, travelers with disabilities state their needs and destinations give matching accessibility information. The paper is a design study with no system test.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://staffprofiles.bournemouth.ac.uk/display/journal-article/15141",
-            "title": "Information-enabled tourism destination marketing: Addressing the accessibility market"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "2014-10",
-          "event": "UW Makeability Lab presented Tohme at UIST 2014. It combines crowdsourcing, computer vision and machine learning to find curb ramps in Google Street View scenes (1,086 scenes, four cities). The CV part alone found 67% of curb ramps.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://makeabilitylab.cs.washington.edu/media/publications/Hara_TohmeDetectingCurbRampsInGoogleStreetViewUsingCrowdsourcingComputerVisionAndMachineLearning_UIST2014.pdf",
-            "title": "Tohme: Detecting Curb Ramps in Google Street View Using Crowdsourcing, Computer Vision, and Machine Learning"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2025-09",
-          "event": "OmniAcc paper (arXiv 2509.07220, 2025-09-08) describes a prototype combining GPT-4, satellite imagery and OpenStreetMap to map wheelchair-accessible features, with personalized routing, hands-free navigation and accessibility Q&A. Crosswalk detection accuracy was 97.5%.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.arxiv.org/abs/2509.07220",
-            "title": "OmniAcc: Personalized Accessibility Assistant Using Generative AI"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2025-11-25",
-          "event": "University of Turin reported CARES, an AI-driven trip planner for autistic adults. It plans personalized itineraries from the sensory features of places. The team tested it with 14 autistic adults (IJHCS, DOI 10.1016/j.ijhcs.2025.103696).",
-          "confidence": "medium",
-          "source": {
-            "url": "https://doi.org/10.1016/j.ijhcs.2025.103696",
-            "title": "Human-centered AI for inclusive tourism: enhancing travel planning for adults with autism spectrum disorder"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2026-02-18",
-          "event": "Experience Grand Rapids launched an AI accessibility travel agent, built with Wheel the World, for travelers with disabilities in Kent County, Michigan. It answers trip-planning and accessibility questions about hotels, restaurants and attractions. It says it is the first destination to do so.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.experiencegr.com/media-articles/post/first-in-the-world-to-launch-ai-accessibility-travel-tool/",
-            "title": "Experience Grand Rapids partners with Wheel the World to help travelers with disabilities plan with confidence"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2025,
-          "statement": "Several new tools aim to use AI to help empower people with disabilities.",
-          "verdict": null,
-          "about": {
-            "title": "AI-Empowered People",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-094"
-        }
-      ]
-    },
     "tech:self-healing-grid-algorithms-fa1595c7-97c8-4623-952a-0c0a7d4e14c2": {
       "level": 7,
       "explainer": "self-healing-grid-algorithms",
@@ -5636,53 +5369,6 @@
             "relation": "narrower"
           },
           "url": "https://www.envisioning.com/hindsight/claims/mit-tr-quoted-2012-001"
-        }
-      ]
-    },
-    "tech:digital-destination-twins-231f2626-f5ba-4446-a903-7fd4b24109a3": {
-      "level": 7,
-      "explainer": "digital-destination-twins",
-      "explainer_text": {
-        "headline": "A virtual copy of a destination lets managers try a crowd plan before putting it on the streets.",
-        "caption": "Planners can spot a likely bottleneck, test redirecting visitors in the model and then act ahead of the crowd."
-      },
-      "description": [
-        "Digital destination twins are sophisticated virtual replicas of tourist destinations, integrating 3D modeling, real-time data (IoT, mobile, social media), and simulation technologies. They create a dynamic digital mirror of a city or region, using GIS, computer vision, and machine learning to render visitor movements, infrastructure use, and environmental conditions. These living simulations go beyond static maps, reflecting current conditions and projecting future scenarios to address challenges like overtourism.",
-        "By enabling destination managers to visualize and anticipate crowd dynamics, these twins facilitate proactive optimization. Planners can test scenarios like adjusting attraction hours or redirecting visitors in the virtual environment before physical implementation. This transforms reactive management into proactive strategies, allowing for more even visitor distribution, identification of infrastructure bottlenecks, and better resource management. Applications include real-time capacity monitoring, predictive modeling of visitor patterns, and emergency planning.",
-        "Early implementations in major tourist cities are integrating smart city data with tourism metrics. The technology supports sustainable tourism by calculating environmental footprints of different visitor scenarios and optimizing resource collection. As destinations balance economic recovery with sustainability, digital twins are becoming essential for data-driven management, with future convergence with AR suggesting enhanced individual tourist experiences."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "2021",
-          "event": "Yang et al. formulated a digital-twin-based smart cultural tourism service scenario for the city of Guilin, a theoretical design study.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://arxiv.org/html/2502.00002v1",
-            "title": "Digital twins in tourism: a systematic literature review"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2024-03-07",
-          "event": "The Dénia city council runs a tourism digital twin built with Invat·tur and Esri. It uses municipal data and pedestrian-count and tourist-concentration data, and several departments (IT, Urban Planning, Beaches, Environment, Local Police) use it.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.esmartcity.es/2024/03/07/gemelo-digital-denia-monitoriza-datos-turisticos-mejorar-planificacion-gestion-promocion-destino",
-            "title": "Gemelo digital de Denia monitoriza datos turísticos para mejorar la planificación, gestión y promoción del destino"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2021,
-          "statement": "Cities are using digital twins of themselves to model the interplay of real-world infrastructure, topography, movement, and population.",
-          "verdict": "faded",
-          "about": {
-            "title": "City-Scale Digital Twins",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-267"
         }
       ]
     },
@@ -6040,50 +5726,6 @@
         }
       ]
     },
-    "tech:ai-transit-signal-priority-adaptive-countdowns-373412af-46bf-49de-8f05-44ef5e7bd30a": {
-      "level": 8,
-      "explainer": "ai-transit-signal-priority-adaptive-countdowns",
-      "explainer_text": {
-        "headline": "The traffic signal holds its green for a bus that is still on the way.",
-        "caption": "With signal countdowns broadcast alongside, these systems can cut transit travel times by 10–25% and make schedules more reliable."
-      },
-      "description": [
-        "AI transit signal priority and adaptive signal systems analyze real-time vehicle telemetry, computer-vision intersection counts, and transit schedules to extend or trigger green lights for buses, trams, and emergency fleets while minimizing broader corridor delay.",
-        "Deployed across major metropolitan transit agencies, these systems deliver rapid gains in transit punctuality and emission reductions at far lower cost than new road infrastructure, though upgrading fragmented legacy signal hardware remains a practical hurdle."
-      ],
-      "history": [
-        {
-          "level": 5,
-          "reached_on": "2008-10",
-          "event": "California PATH reported field tests of a prototype Adaptive TSP system that predicts bus arrival times at intersections from AVL data and requests signal priority.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://its.berkeley.edu/node/2747",
-            "title": "Toward Deployment of Adaptive Transit Signal Priority Systems"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2019-07",
-          "event": "The City of Arcadia, California and Connected Signals launched cloud-based, AI-predictive transit signal priority for city buses on fixed routes, using existing cellular and bus hardware. The project began in 2018-06 with LA Metro Net Toll grant funding.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.metro-magazine.com/technology/news/734780/calif-city-launches-new-smart-signal-priority-system-for-mass-transit",
-            "title": "Calif. city launches new smart signal priority system for mass transit"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2022-07",
-          "event": "TriMet awarded the Division Transit Project to LYT. LYT's cloud-based AI and machine-learning TSP was installed at 58 intersections, and the corridor opened to passengers on 2022-09-18.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://lyt.ai/blog/trimet-deploys-lyt-intelligent-transit-signal-priority-software-in-portland-area-for-improved-bus-and-traffic-flow",
-            "title": "TriMet Deploys LYT Intelligent Transit Signal Priority Software in Portland Area for Improved Bus and Traffic Flow"
-          }
-        }
-      ]
-    },
     "tech:carbon-accounting-platforms-11b64d93-4646-458d-8294-ded665a2dc85": {
       "level": 8,
       "explainer": "carbon-accounting-platforms",
@@ -6138,113 +5780,6 @@
             "relation": "same"
           },
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-352"
-        }
-      ]
-    },
-    "tech:climate-adaptive-infrastructure-3b32ed53-f7ec-4bd5-a1e4-5f18d39f7434": {
-      "level": 7,
-      "explainer": "climate-adaptive-infrastructure",
-      "explainer_text": {
-        "headline": "A passive roof coating sends heat back to the sky, so a building cools without external power.",
-        "caption": "Combined with phase-change materials and reflective membranes, such coatings can lower building and street temperatures by up to 10°C."
-      },
-      "description": [
-        "Climate-adaptive infrastructure integrates passive radiative-cooling coatings, phase-change materials, and reflective membranes to reduce building and street temperatures by up to 10°C without energy input. For flood resilience, porous pavements, bioswales, and smart stormwater tunnels manage heavy rainfall, while modular floating structures and amphibious foundations offer solutions for coastal areas facing sea-level rise. Embedded sensors monitor infrastructure like bridges and levees for thermal expansion and scour, enabling predictive maintenance.",
-        "Cities are piloting white roofs and heat-resilient transit shelters, while developers in flood-prone regions are constructing floating schools and logistics hubs. Industrial facilities are adopting passive cooling for warehouses and data centers to lower peak loads and meet net-zero targets. Infrastructure investment models are increasingly incorporating resilience metrics, favoring retrofits that extend asset lifespan under extreme weather conditions.",
-        "While specific components have reached TRL 6-8, widespread adoption is hindered by the need for updated codes and financing mechanisms. Insurers are beginning to offer discounts for adaptive features, and regulatory bodies are revising design standards. As climate-related losses mount, climate-adaptive infrastructure is expected to transition from pilot projects to mandated solutions, significantly influencing urban planning and civil engineering practices."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1967",
-          "event": "Félix Trombe hypothesized passive daytime radiative cooling through the atmospheric infrared window.",
-          "confidence": "low",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Passive_daytime_radiative_cooling",
-            "title": "Passive daytime radiative cooling"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1967-03-21",
-          "event": "Felix Trombe's patent (filed 1965-10-14) describes radiating devices for air conditioning of buildings, with roof-mounted and north-side radiators.",
-          "confidence": "low",
-          "source": {
-            "url": "https://patents.google.com/patent/US3310102A/en",
-            "title": "Devices for lowering the temperature of a body by heat radiation therefrom (US 3,310,102)"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1972",
-          "event": "Franklin Institute Research Laboratories, for the US EPA, reported lab tests of porous asphalt concrete for urban runoff control.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://agris.fao.org/search/en/records/65dde83d4c5aef494fd708a7",
-            "title": "Investigation of porous pavements for urban runoff control"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "1980-11",
-          "event": "Lawrence Berkeley Laboratory built a radiative cooling test facility and tested two prototype radiator surfaces (aluminized PVF and white paint under polyethylene windscreens).",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.osti.gov/biblio/6541558",
-            "title": "Radiative cooling test facility and performance evaluation of 4-MIL aluminized polyvinyl fluoride and white-paint surfaces"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2019-12",
-          "event": "Grocery Outlet installed SkyCool radiative cooling panels on its Stockton, California store roof (Lime Energy financed); refrigeration energy use fell 15%. SkyCool had signed several paying California customers from 2017 to 2019.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.popsci.com/science/modern-air-conditioning-obsolete/",
-            "title": "This California company wants to make modern AC obsolete"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2024,
-          "statement": "New practices and technologies are helping us plan for future climate change and crises.",
-          "verdict": null,
-          "about": {
-            "title": "Resilient Design",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-500"
-        },
-        {
-          "year": 2025,
-          "statement": "Cities are integrating floating infrastructure, climate-adaptive transit, and resource-efficient developments to enhance resilience and sustainability.",
-          "verdict": null,
-          "about": {
-            "title": "Hybrid Urban Systems",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-369"
-        },
-        {
-          "year": 2025,
-          "statement": "Cities are deploying AI, ecological modeling, and green infrastructure to mitigate rising urban temperatures and enhance climate resilience.",
-          "verdict": null,
-          "about": {
-            "title": "Cooling & Green Infrastructure",
-            "relation": "broader"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-370"
-        },
-        {
-          "year": 2025,
-          "statement": "The rise of resilient design in response to climate change, disease, and humanitarian disasters is transforming the built environment.",
-          "verdict": null,
-          "about": {
-            "title": "Resilient Design",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-501"
         }
       ]
     },
@@ -6322,82 +5857,6 @@
             "relation": "narrower"
           },
           "url": "https://www.envisioning.com/hindsight/claims/deloitte-tech-trends-2015-014"
-        }
-      ]
-    },
-    "tech:decentralised-energy-grid-ceb674e7-6570-422a-a26d-8581f39fb9aa": {
-      "level": 8,
-      "explainer": "decentralised-energy-grid",
-      "explainer_text": {
-        "headline": "Power is made close to where it is used, and a smart grid balances where it goes.",
-        "caption": "Surplus can be stored in a battery or sold to neighbours or the main grid, and shorter distances reduce transmission losses."
-      },
-      "description": [
-        "A decentralised energy grid integrates distributed energy resources—such as rooftop photovoltaics, local battery storage, heat pumps, and bidirectional electric vehicles—into a coordinated, two-way power system. Software orchestration and smart inverters allow local clusters to balance supply and demand or island during central-grid disruptions.",
-        "Expanding rapidly across utilities, industrial campuses, and rural electrification projects, decentralised grids improve resilience and accelerate renewable integration. Key hurdles include interconnection queues, distribution-level visibility, cybersecurity of millions of endpoints, and regulatory reform."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1980",
-          "event": "Schweppe, Tabors, Kirtley and others (MIT) described Homeostatic Utility Control in IEEE Transactions on Power Apparatus and Systems. It keeps supply and demand in equilibrium through time-varying spot prices, communication with customers and frequency-adaptive load control.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://manuscript.isc.ac/Inventory/49/1187602.htm",
-            "title": "Homeostatic Utility Control"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "2000-11",
-          "event": "Marnay, Rubio and Siddiqui (Berkeley Lab, CERTS) described the microgrid: small generators, storage and loads acting as one controllable entity toward the main grid. They set out the application, with no experiment.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.osti.gov/biblio/843057",
-            "title": "Shape of the microgrid"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2001",
-          "event": "A microgrid for 12 houses at Gaidouromantra, Kythnos, was set up under EU projects. It had PV, lead-acid batteries and a diesel backup. SMA tested early bidirectional battery inverters there, and the project tested network control algorithms under real conditions.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://kleanindustries.com/insights/market-analysis-reports/how-one-island-hopes-to-stay-above-water-by-pioneering-a-solar-powered-microgrid/",
-            "title": "How one island hopes to stay above water by pioneering a solar-powered microgrid"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2005",
-          "event": "A microgrid of fuel cells, photovoltaics and a sodium-sulfur battery, all behind inverters, ran at the Aichi EXPO 2005 site in the NEDO regional power grid demonstration. It separated from the utility grid and stayed controllable through load changes for about three weeks.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.jstage.jst.go.jp/article/ieejpes/127/1/127_1_145/_article/-char/en",
-            "title": "A Study of Isolated Operation of a Microgrid Configured with New Energy Generators"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2008-11",
-          "event": "E-Energy Modellstadt Mannheim, led by MVV Energie, began demonstrating an intelligent model grid in a field test with up to 1,500 real participants. It covered decentralised renewable generation, storage and two-way communication between operators and end users.",
-          "confidence": "low",
-          "source": {
-            "url": "https://iee.fraunhofer.de/en/research_projects/search/2012/e-energy-modellstadt-mannheim--model-city-mannheim-.html",
-            "title": "E-Energy Modellstadt Mannheim (Model City Mannheim)"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2023,
-          "statement": "To implement this on a large scale, however, the grid must also transition from a unidirectional power flow model — from large power plants to consumers — to a “smart grid” that supports bi-directional flows from diverse sources and locations.",
-          "verdict": "faded",
-          "about": {
-            "title": "Smart grids and distributed energy",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/a16z-big-ideas-2024-002"
         }
       ]
     },
@@ -6793,61 +6252,6 @@
         }
       ]
     },
-    "tech:underground-flood-control-infrastructure-g-cans-7af22ae7-95f9-4afc-9c69-6ead404fd540": {
-      "level": 9,
-      "explainer": "underground-flood-control-infrastructure-g-cans",
-      "explainer_text": {
-        "headline": "Tokyo sends river floodwater through a route under the city and pumps it into the Edogawa River.",
-        "caption": "Overflow is diverted 50 metres below ground, which reduces flood damage in the metropolitan area."
-      },
-      "description": [
-        "The Metropolitan Area Outer Underground Discharge Channel (G-Cans Project), completed in 2006, is the world's largest underground flood water diversion facility. Located 50 meters beneath Tokyo, it comprises five massive cylindrical shafts connected by tunnels leading to a pressure-adjusting water tank. This system can divert 200 cubic meters of floodwater per second from overflowing rivers into the Edogawa River, significantly reducing flood damage in the metropolitan area.",
-        "The G-Cans system has proven its efficacy, activating over 150 times and preventing billions in flood damage. Its pumps, powered by repurposed jet turbine engines, ensure rapid drainage. This \"invisible infrastructure\" approach, where massive investment is made in unseen systems, is a hallmark of Japanese engineering and is increasingly studied globally as urban flooding intensifies due to climate change.",
-        "While G-Cans remains unmatched in scale, similar underground flood control systems are being developed or studied internationally. Projects like the Bisagno river tunnel system in Genoa and the examination of flood risk governance in the Philippines highlight a growing global interest in subterranean solutions for water management, adapting Japan's model to different urban contexts."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "1992-04",
-          "event": "Full-scale survey of the planned site for the outer underground discharge channel began, after the 1983 basin plan; the large-scale project was approved in 1992-04 and the detailed design study followed.",
-          "confidence": "low",
-          "source": {
-            "url": "https://ja.wikipedia.org/wiki/%E9%A6%96%E9%83%BD%E5%9C%8F%E5%A4%96%E9%83%AD%E6%94%BE%E6%B0%B4%E8%B7%AF",
-            "title": "首都圏外郭放水路 (Wikipedia)"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1994-02-01",
-          "event": "The Public Works Research Institute published hydraulic model experiments on the channel's inlet drop shafts. They measured energy dissipation in free fall, losses under pressure flow, entrained air and noise, and used the results to select the shaft type (PWRI Technical Memorandum No. 3243).",
-          "confidence": "medium",
-          "source": {
-            "url": "https://thesis.pwri.go.jp/public_detail/101177",
-            "title": "首都圏外郭放水路の流入立坑に関する水理模型実験 (Hydraulic Model Experiments of the Inlet Dropshafts for the Outer Metropolitan Diversion Tunnel)"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2002-06",
-          "event": "Trial water passing began in the first section (about 3.3 km, shafts 1 to 3), and the pump station has operated since then, taking real flood water.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.ktr.mlit.go.jp/edogawa/edogawa00352.html",
-            "title": "Edogawa River Office page on the outer underground discharge channel"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2006-06",
-          "event": "The whole 6.3 km channel with five shafts, pressure tank and pumps was completed and began full service.",
-          "confidence": "high",
-          "source": {
-            "url": "https://ja.wikipedia.org/wiki/%E9%A6%96%E9%83%BD%E5%9C%8F%E5%A4%96%E9%83%AD%E6%94%BE%E6%B0%B4%E8%B7%AF",
-            "title": "首都圏外郭放水路 (Wikipedia)"
-          }
-        }
-      ]
-    },
     "tech:urban-digital-twins-32f363e7-6078-4c77-bacb-aa34112f5d7e": {
       "level": 7,
       "explainer": "urban-digital-twins",
@@ -7219,6 +6623,132 @@
         }
       ]
     },
+    "tech:ai-transit-signal-priority-adaptive-countdowns-373412af-46bf-49de-8f05-44ef5e7bd30a": {
+      "level": 8,
+      "explainer": "ai-transit-signal-priority-adaptive-countdowns",
+      "explainer_text": {
+        "headline": "The traffic signal holds its green for a bus that is still on the way.",
+        "caption": "With signal countdowns broadcast alongside, these systems can cut transit travel times by 10–25% and make schedules more reliable."
+      },
+      "description": [
+        "AI transit signal priority and adaptive signal systems analyze real-time vehicle telemetry, computer-vision intersection counts, and transit schedules to extend or trigger green lights for buses, trams, and emergency fleets while minimizing broader corridor delay.",
+        "Deployed across major metropolitan transit agencies, these systems deliver rapid gains in transit punctuality and emission reductions at far lower cost than new road infrastructure, though upgrading fragmented legacy signal hardware remains a practical hurdle."
+      ],
+      "history": [
+        {
+          "level": 5,
+          "reached_on": "2008-10",
+          "event": "California PATH reported field tests of a prototype Adaptive TSP system that predicts bus arrival times at intersections from AVL data and requests signal priority.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://its.berkeley.edu/node/2747",
+            "title": "Toward Deployment of Adaptive Transit Signal Priority Systems"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2019-07",
+          "event": "The City of Arcadia, California and Connected Signals launched cloud-based, AI-predictive transit signal priority for city buses on fixed routes, using existing cellular and bus hardware. The project began in 2018-06 with LA Metro Net Toll grant funding.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.metro-magazine.com/technology/news/734780/calif-city-launches-new-smart-signal-priority-system-for-mass-transit",
+            "title": "Calif. city launches new smart signal priority system for mass transit"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2022-07",
+          "event": "TriMet awarded the Division Transit Project to LYT. LYT's cloud-based AI and machine-learning TSP was installed at 58 intersections, and the corridor opened to passengers on 2022-09-18.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://lyt.ai/blog/trimet-deploys-lyt-intelligent-transit-signal-priority-software-in-portland-area-for-improved-bus-and-traffic-flow",
+            "title": "TriMet Deploys LYT Intelligent Transit Signal Priority Software in Portland Area for Improved Bus and Traffic Flow"
+          }
+        }
+      ]
+    },
+    "tech:digital-destination-twins-231f2626-f5ba-4446-a903-7fd4b24109a3": {
+      "level": 7,
+      "explainer": "digital-destination-twins",
+      "explainer_text": {
+        "headline": "A virtual copy of a destination lets managers try a crowd plan before putting it on the streets.",
+        "caption": "Planners can spot a likely bottleneck, test redirecting visitors in the model and then act ahead of the crowd."
+      },
+      "description": [
+        "Digital destination twins are sophisticated virtual replicas of tourist destinations, integrating 3D modeling, real-time data (IoT, mobile, social media), and simulation technologies. They create a dynamic digital mirror of a city or region, using GIS, computer vision, and machine learning to render visitor movements, infrastructure use, and environmental conditions. These living simulations go beyond static maps, reflecting current conditions and projecting future scenarios to address challenges like overtourism.",
+        "By enabling destination managers to visualize and anticipate crowd dynamics, these twins facilitate proactive optimization. Planners can test scenarios like adjusting attraction hours or redirecting visitors in the virtual environment before physical implementation. This transforms reactive management into proactive strategies, allowing for more even visitor distribution, identification of infrastructure bottlenecks, and better resource management. Applications include real-time capacity monitoring, predictive modeling of visitor patterns, and emergency planning.",
+        "Early implementations in major tourist cities are integrating smart city data with tourism metrics. The technology supports sustainable tourism by calculating environmental footprints of different visitor scenarios and optimizing resource collection. As destinations balance economic recovery with sustainability, digital twins are becoming essential for data-driven management, with future convergence with AR suggesting enhanced individual tourist experiences."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "2021",
+          "event": "Yang et al. formulated a digital-twin-based smart cultural tourism service scenario for the city of Guilin, a theoretical design study.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://arxiv.org/html/2502.00002v1",
+            "title": "Digital twins in tourism: a systematic literature review"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2024-03-07",
+          "event": "The Dénia city council runs a tourism digital twin built with Invat·tur and Esri. It uses municipal data and pedestrian-count and tourist-concentration data, and several departments (IT, Urban Planning, Beaches, Environment, Local Police) use it.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.esmartcity.es/2024/03/07/gemelo-digital-denia-monitoriza-datos-turisticos-mejorar-planificacion-gestion-promocion-destino",
+            "title": "Gemelo digital de Denia monitoriza datos turísticos para mejorar la planificación, gestión y promoción del destino"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2021,
+          "statement": "Cities are using digital twins of themselves to model the interplay of real-world infrastructure, topography, movement, and population.",
+          "verdict": "faded",
+          "about": {
+            "title": "City-Scale Digital Twins",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-267"
+        }
+      ]
+    },
+    "tech:tourism-risk-intelligence-platforms-cbeb3713-fbba-4ef5-9cad-8ffb5cf8646f": {
+      "level": 8,
+      "explainer": "tourism-risk-intelligence-platforms",
+      "explainer_text": {
+        "headline": "Health, climate and geopolitical data become a live risk assessment for each location.",
+        "caption": "Travel teams can reroute a trip as a threat develops, without waiting for an infrequent government advisory."
+      },
+      "description": [
+        "These platforms integrate geospatial analytics, real-time data aggregation, and predictive modeling to assess travel risks. They combine diverse data streams, including health, climate, and geopolitical information, using machine learning and natural language processing to generate dynamic threat assessments. The systems provide location-specific, real-time risk evaluations, addressing the limitations of traditional, infrequent government advisories.",
+        "Industry players like tour operators, travel management companies, and corporate travel departments use these platforms for proactive risk mitigation, such as rerouting itineraries or triggering evacuation protocols. Travel insurers also leverage them for coverage adjustments, while individual travelers can make more informed decisions. Early adoption has shown value in managing complex itineraries and responding to crises, with a trend towards personalized risk assessments based on traveler profiles.",
+        "As the technology matures, integration with mobile connectivity allows for real-time threat notifications, enhancing traveler safety. While prototypes are operational, widespread commercial deployment across all segments of the tourism industry is still developing, indicating a TRL of 7."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "2000-07-19",
+          "event": "iJET Travel Intelligence filed US patent application 09/619,245 for a system that collects outside data, filters it for travel relevance, applies rules tied to each traveler's profile and delivers reports. It was granted as US 6,842,737 in January 2005.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://patents.google.com/patent/US6842737B1/en",
+            "title": "US6842737B1 - Travel information method and associated system"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2001-03-13",
+          "event": "iJET Travel Intelligence signed Prudential Securities as its first corporate customer, covering 14,000 employees. It launched WorldcuePRO on 2001-04-04 with Worldspan as the other launch customer.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://newsoutlines.blogspot.com/2001/03/ijet-will-provide-travel-intelligence.html",
+            "title": "iJET Will Provide Travel Intelligence Services to Prudential Securities"
+          }
+        }
+      ]
+    },
     "tech:solar-car-park-canopies-fd55f167-a273-4e1f-ae83-73eba26ef523": {
       "level": 9,
       "explainer": "solar-car-park-canopies",
@@ -7254,6 +6784,194 @@
         }
       ]
     },
+    "tech:integrated-autonomous-energy-grid-2d1b0b13-9e8e-4386-b10e-6f3f9519a8e0": {
+      "level": 7,
+      "explainer": "integrated-autonomous-energy-grid",
+      "explainer_text": {
+        "headline": "An AI forecasts supply and demand, then decides where each surge of solar and wind power goes.",
+        "caption": "Storage and flexible demand can absorb swings in renewable output and help keep the city grid balanced."
+      },
+      "description": [
+        "An integrated autonomous energy grid integrates renewable generation, storage, EVs and demand response into one intelligently managed network. It relies on a network of sensors and smart meters that feed an AI system, which analyses data in real time. AI and machine learning predict supply and demand and optimize energy flows in real time. The grid integrates solar and wind with traditional infrastructure and dynamically adjusts to fluctuations in production and consumption. It can predict renewable generation from weather forecasts and optimize when storage charges and discharges, and these predictive capabilities let the grid anticipate future energy needs.",
+        "The technology addresses solar and wind intermittency, the complexity of distributed resources, real-time balancing and grid stability. Energy demand will rise with urbanisation, which strains existing infrastructure. Such a grid could enable high renewable penetration, reduce energy costs, improve resilience and let communities manage their own energy. It also reduces carbon emissions and increases the energy independence and resilience of cities.",
+        "Applications include smart city energy systems, microgrids that operate independently, and community solar and storage integration. As of 2026, utilities and technology companies are developing and deploying these systems. Challenges include cybersecurity, regulatory approval for automated control, integration with legacy systems and the reliability of AI decisions."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "2017-10",
+          "event": "NREL researchers published the Autonomous Energy Grids concept: self-optimizing, self-healing cells that coordinate variable generation, storage and controllable loads using real-time data.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.osti.gov/biblio/1399662",
+            "title": "Autonomous Energy Grids: Preprint"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2018",
+          "event": "NREL and Heila Technologies ran NREL autonomous-grid control algorithms on Heila controllers at the Stone Edge Farm microgrid. 20 of its assets acted together as a virtual power plant. The authors call it a small demonstration.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://spectrum.ieee.org/tomorrows-power-grid-will-be-autonomous",
+            "title": "Tomorrow's Power Grid Will Be Autonomous"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2020-04",
+          "event": "NREL and Holy Cross Energy ran autonomous energy grid control software in the first houses of Basalt Vista, Colorado. Each home has rooftop solar, a battery and an EV charger. The first family had moved in during 2019.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://federallabs.org/communications/federal-lab-news/with-nrel-technology,-every-home-can-be-its-own-power-plant",
+            "title": "With NREL technology, every home can be its own power plant"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2023,
+          "statement": "To implement this on a large scale, however, the grid must also transition from a unidirectional power flow model — from large power plants to consumers — to a “smart grid” that supports bi-directional flows from diverse sources and locations.",
+          "verdict": "faded",
+          "about": {
+            "title": "Smart grids and distributed energy",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/a16z-big-ideas-2024-002"
+        }
+      ]
+    },
+    "tech:underground-flood-control-infrastructure-g-cans-7af22ae7-95f9-4afc-9c69-6ead404fd540": {
+      "level": 9,
+      "explainer": "underground-flood-control-infrastructure-g-cans",
+      "explainer_text": {
+        "headline": "Tokyo sends river floodwater through a route under the city and pumps it into the Edogawa River.",
+        "caption": "Overflow is diverted 50 metres below ground, which reduces flood damage in the metropolitan area."
+      },
+      "description": [
+        "The Metropolitan Area Outer Underground Discharge Channel (G-Cans Project), completed in 2006, is the world's largest underground flood water diversion facility. Located 50 meters beneath Tokyo, it comprises five massive cylindrical shafts connected by tunnels leading to a pressure-adjusting water tank. This system can divert 200 cubic meters of floodwater per second from overflowing rivers into the Edogawa River, significantly reducing flood damage in the metropolitan area.",
+        "The G-Cans system has proven its efficacy, activating over 150 times and preventing billions in flood damage. Its pumps, powered by repurposed jet turbine engines, ensure rapid drainage. This \"invisible infrastructure\" approach, where massive investment is made in unseen systems, is a hallmark of Japanese engineering and is increasingly studied globally as urban flooding intensifies due to climate change.",
+        "While G-Cans remains unmatched in scale, similar underground flood control systems are being developed or studied internationally. Projects like the Bisagno river tunnel system in Genoa and the examination of flood risk governance in the Philippines highlight a growing global interest in subterranean solutions for water management, adapting Japan's model to different urban contexts."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1992-04",
+          "event": "Full-scale survey of the planned site for the outer underground discharge channel began, after the 1983 basin plan; the large-scale project was approved in 1992-04 and the detailed design study followed.",
+          "confidence": "low",
+          "source": {
+            "url": "https://ja.wikipedia.org/wiki/%E9%A6%96%E9%83%BD%E5%9C%8F%E5%A4%96%E9%83%AD%E6%94%BE%E6%B0%B4%E8%B7%AF",
+            "title": "首都圏外郭放水路 (Wikipedia)"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1994-02-01",
+          "event": "The Public Works Research Institute published hydraulic model experiments on the channel's inlet drop shafts. They measured energy dissipation in free fall, losses under pressure flow, entrained air and noise, and used the results to select the shaft type (PWRI Technical Memorandum No. 3243).",
+          "confidence": "medium",
+          "source": {
+            "url": "https://thesis.pwri.go.jp/public_detail/101177",
+            "title": "首都圏外郭放水路の流入立坑に関する水理模型実験 (Hydraulic Model Experiments of the Inlet Dropshafts for the Outer Metropolitan Diversion Tunnel)"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2002-06",
+          "event": "Trial water passing began in the first section (about 3.3 km, shafts 1 to 3), and the pump station has operated since then, taking real flood water.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.ktr.mlit.go.jp/edogawa/edogawa00352.html",
+            "title": "Edogawa River Office page on the outer underground discharge channel"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2006-06",
+          "event": "The whole 6.3 km channel with five shafts, pressure tank and pumps was completed and began full service.",
+          "confidence": "high",
+          "source": {
+            "url": "https://ja.wikipedia.org/wiki/%E9%A6%96%E9%83%BD%E5%9C%8F%E5%A4%96%E9%83%AD%E6%94%BE%E6%B0%B4%E8%B7%AF",
+            "title": "首都圏外郭放水路 (Wikipedia)"
+          }
+        }
+      ]
+    },
+    "tech:decentralised-energy-grid-ceb674e7-6570-422a-a26d-8581f39fb9aa": {
+      "level": 8,
+      "explainer": "decentralised-energy-grid",
+      "explainer_text": {
+        "headline": "Power is made close to where it is used, and a smart grid balances where it goes.",
+        "caption": "Surplus can be stored in a battery or sold to neighbours or the main grid, and shorter distances reduce transmission losses."
+      },
+      "description": [
+        "A decentralised energy grid integrates distributed energy resources—such as rooftop photovoltaics, local battery storage, heat pumps, and bidirectional electric vehicles—into a coordinated, two-way power system. Software orchestration and smart inverters allow local clusters to balance supply and demand or island during central-grid disruptions.",
+        "Expanding rapidly across utilities, industrial campuses, and rural electrification projects, decentralised grids improve resilience and accelerate renewable integration. Key hurdles include interconnection queues, distribution-level visibility, cybersecurity of millions of endpoints, and regulatory reform."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1980",
+          "event": "Schweppe, Tabors, Kirtley and others (MIT) described Homeostatic Utility Control in IEEE Transactions on Power Apparatus and Systems. It keeps supply and demand in equilibrium through time-varying spot prices, communication with customers and frequency-adaptive load control.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://manuscript.isc.ac/Inventory/49/1187602.htm",
+            "title": "Homeostatic Utility Control"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "2000-11",
+          "event": "Marnay, Rubio and Siddiqui (Berkeley Lab, CERTS) described the microgrid: small generators, storage and loads acting as one controllable entity toward the main grid. They set out the application, with no experiment.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.osti.gov/biblio/843057",
+            "title": "Shape of the microgrid"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2001",
+          "event": "A microgrid for 12 houses at Gaidouromantra, Kythnos, was set up under EU projects. It had PV, lead-acid batteries and a diesel backup. SMA tested early bidirectional battery inverters there, and the project tested network control algorithms under real conditions.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://kleanindustries.com/insights/market-analysis-reports/how-one-island-hopes-to-stay-above-water-by-pioneering-a-solar-powered-microgrid/",
+            "title": "How one island hopes to stay above water by pioneering a solar-powered microgrid"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2005",
+          "event": "A microgrid of fuel cells, photovoltaics and a sodium-sulfur battery, all behind inverters, ran at the Aichi EXPO 2005 site in the NEDO regional power grid demonstration. It separated from the utility grid and stayed controllable through load changes for about three weeks.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.jstage.jst.go.jp/article/ieejpes/127/1/127_1_145/_article/-char/en",
+            "title": "A Study of Isolated Operation of a Microgrid Configured with New Energy Generators"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2008-11",
+          "event": "E-Energy Modellstadt Mannheim, led by MVV Energie, began demonstrating an intelligent model grid in a field test with up to 1,500 real participants. It covered decentralised renewable generation, storage and two-way communication between operators and end users.",
+          "confidence": "low",
+          "source": {
+            "url": "https://iee.fraunhofer.de/en/research_projects/search/2012/e-energy-modellstadt-mannheim--model-city-mannheim-.html",
+            "title": "E-Energy Modellstadt Mannheim (Model City Mannheim)"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2023,
+          "statement": "To implement this on a large scale, however, the grid must also transition from a unidirectional power flow model — from large power plants to consumers — to a “smart grid” that supports bi-directional flows from diverse sources and locations.",
+          "verdict": "faded",
+          "about": {
+            "title": "Smart grids and distributed energy",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/a16z-big-ideas-2024-002"
+        }
+      ]
+    },
     "tech:closed-loop-water-recycling-systems-98efcbf1-dc4e-411f-8795-b75dd7f937e6": {
       "level": 7,
       "explainer": "closed-loop-water-recycling-systems",
@@ -7276,6 +6994,531 @@
             "url": "https://mineclosure.gtk.fi/emalahleni-water-treatment-plant/",
             "title": "eMalahleni water treatment plant"
           }
+        }
+      ]
+    },
+    "tech:floating-homes-for-climate-adaptation-b9dd4261-0b12-4b5d-9032-5978aaf93f0a": {
+      "level": 8,
+      "explainer": "floating-homes-for-climate-adaptation",
+      "explainer_text": {
+        "headline": "A buoyant base lets the home ride up on a flood that would fill a fixed house.",
+        "caption": "The home stays anchored while it rises and falls with the water, one way for cities to adapt to flood risk and rising seas."
+      },
+      "description": [
+        "Floating homes represent an emerging strategy for urban adaptation to climate change, specifically addressing rising sea levels and increased flood risks. These structures are anchored but designed to float, allowing them to rise and fall with fluctuating water levels. This design inherently enhances urban resilience and offers a novel model for sustainable living, potentially enabling multifunctional use of waterfront spaces.",
+        "The Netherlands is a pioneer in this field, with projects like Amsterdam's Schoonschip demonstrating the viability of floating communities. These homes are typically constructed using conventional materials like timber and steel, and often integrate energy-efficient technologies such as solar panels and heat pumps. Firms like Waterstudio are actively designing various floating structures, including homes, offices, and schools.",
+        "Despite progress, challenges remain, particularly concerning the integration of infrastructure and the long-term effects of severe weather events. Nevertheless, floating homes align with broader climate adaptation goals and are attracting global interest, suggesting a potential future for urban development in flood-prone regions."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1994-09-20",
+          "event": "US patent 5,347,949 'Landlocked floating house' (filed 1993-11-08) describes a factory-built house on piers with a foam float underneath, so it floats in floodwater and is held by telescoping piers.",
+          "confidence": "low",
+          "source": {
+            "url": "https://patents.google.com/patent/US5347949",
+            "title": "US5347949A - Landlocked floating house"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1998",
+          "event": "Dura Vermeer, Factor Architecten and Boiten began designing floating and amphibious flood-adaptive houses for Maasbommel on the Maas.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://climate-adapt.eea.europa.eu/en/metadata/case-studies/amphibious-housing-in-maasbommel-the-netherlands",
+            "title": "Amphibious housing in Maasbommel, the Netherlands"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2004-05-07",
+          "event": "Dura Vermeer's Maasbommel houses were built as full units: wood on a hollow concrete base, tied to mooring posts with sliding rings and flexible utility pipes, so they rise with floodwater. The first residents were about to move in.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.nbcnews.com/id/wbna4852739",
+            "title": "These homes are built for climate change (AP, 2004-05-07)"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2005",
+          "event": "Maasbommel: 14 floating and 32 amphibious houses completed and occupied beside the Maas as a Dutch government flood-adaptation experiment.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://climate-adapt.eea.europa.eu/en/metadata/case-studies/amphibious-housing-in-maasbommel-the-netherlands",
+            "title": "Amphibious housing in Maasbommel, the Netherlands"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2005",
+          "event": "Maasbommel houses were sold to buyers at about 320,000 euros each with a 15-year guarantee on floating ability.",
+          "confidence": "low",
+          "source": {
+            "url": "https://climate-adapt.eea.europa.eu/en/metadata/case-studies/amphibious-housing-in-maasbommel-the-netherlands",
+            "title": "Amphibious housing in Maasbommel, the Netherlands"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2023,
+          "statement": "Floating ocean cities provide a potential solution to rising sea levels and scarce available land.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Floating Cities",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-668"
+        },
+        {
+          "year": 2024,
+          "statement": "The Institute for Economics and Peace predicts that by 2050, more than 1 billion people may have to deal with inadequate infrastructure due to sea-level rise.",
+          "verdict": null,
+          "about": {
+            "title": "Floating Cities",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-366"
+        }
+      ]
+    },
+    "tech:climate-adaptive-infrastructure-3b32ed53-f7ec-4bd5-a1e4-5f18d39f7434": {
+      "level": 7,
+      "explainer": "climate-adaptive-infrastructure",
+      "explainer_text": {
+        "headline": "A passive roof coating sends heat back to the sky, so a building cools without external power.",
+        "caption": "Combined with phase-change materials and reflective membranes, such coatings can lower building and street temperatures by up to 10°C."
+      },
+      "description": [
+        "Climate-adaptive infrastructure integrates passive radiative-cooling coatings, phase-change materials, and reflective membranes to reduce building and street temperatures by up to 10°C without energy input. For flood resilience, porous pavements, bioswales, and smart stormwater tunnels manage heavy rainfall, while modular floating structures and amphibious foundations offer solutions for coastal areas facing sea-level rise. Embedded sensors monitor infrastructure like bridges and levees for thermal expansion and scour, enabling predictive maintenance.",
+        "Cities are piloting white roofs and heat-resilient transit shelters, while developers in flood-prone regions are constructing floating schools and logistics hubs. Industrial facilities are adopting passive cooling for warehouses and data centers to lower peak loads and meet net-zero targets. Infrastructure investment models are increasingly incorporating resilience metrics, favoring retrofits that extend asset lifespan under extreme weather conditions.",
+        "While specific components have reached TRL 6-8, widespread adoption is hindered by the need for updated codes and financing mechanisms. Insurers are beginning to offer discounts for adaptive features, and regulatory bodies are revising design standards. As climate-related losses mount, climate-adaptive infrastructure is expected to transition from pilot projects to mandated solutions, significantly influencing urban planning and civil engineering practices."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1967",
+          "event": "Félix Trombe hypothesized passive daytime radiative cooling through the atmospheric infrared window.",
+          "confidence": "low",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Passive_daytime_radiative_cooling",
+            "title": "Passive daytime radiative cooling"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1967-03-21",
+          "event": "Felix Trombe's patent (filed 1965-10-14) describes radiating devices for air conditioning of buildings, with roof-mounted and north-side radiators.",
+          "confidence": "low",
+          "source": {
+            "url": "https://patents.google.com/patent/US3310102A/en",
+            "title": "Devices for lowering the temperature of a body by heat radiation therefrom (US 3,310,102)"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1972",
+          "event": "Franklin Institute Research Laboratories, for the US EPA, reported lab tests of porous asphalt concrete for urban runoff control.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://agris.fao.org/search/en/records/65dde83d4c5aef494fd708a7",
+            "title": "Investigation of porous pavements for urban runoff control"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "1980-11",
+          "event": "Lawrence Berkeley Laboratory built a radiative cooling test facility and tested two prototype radiator surfaces (aluminized PVF and white paint under polyethylene windscreens).",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.osti.gov/biblio/6541558",
+            "title": "Radiative cooling test facility and performance evaluation of 4-MIL aluminized polyvinyl fluoride and white-paint surfaces"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2019-12",
+          "event": "Grocery Outlet installed SkyCool radiative cooling panels on its Stockton, California store roof (Lime Energy financed); refrigeration energy use fell 15%. SkyCool had signed several paying California customers from 2017 to 2019.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.popsci.com/science/modern-air-conditioning-obsolete/",
+            "title": "This California company wants to make modern AC obsolete"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2024,
+          "statement": "New practices and technologies are helping us plan for future climate change and crises.",
+          "verdict": null,
+          "about": {
+            "title": "Resilient Design",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-500"
+        },
+        {
+          "year": 2025,
+          "statement": "Cities are integrating floating infrastructure, climate-adaptive transit, and resource-efficient developments to enhance resilience and sustainability.",
+          "verdict": null,
+          "about": {
+            "title": "Hybrid Urban Systems",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-369"
+        },
+        {
+          "year": 2025,
+          "statement": "Cities are deploying AI, ecological modeling, and green infrastructure to mitigate rising urban temperatures and enhance climate resilience.",
+          "verdict": null,
+          "about": {
+            "title": "Cooling & Green Infrastructure",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-370"
+        },
+        {
+          "year": 2025,
+          "statement": "The rise of resilient design in response to climate change, disease, and humanitarian disasters is transforming the built environment.",
+          "verdict": null,
+          "about": {
+            "title": "Resilient Design",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-501"
+        }
+      ]
+    },
+    "tech:virtual-telepresence-tourism-355f3a70-e684-4823-9326-74364c4778d6": {
+      "level": 6,
+      "explainer": "virtual-telepresence-tourism",
+      "explainer_text": {
+        "headline": "A telepresence robot lets a visitor look around and move through a site without travelling there.",
+        "caption": "Piloted at archaeological sites, this kind of remote visit can widen access and help preserve fragile places."
+      },
+      "description": [
+        "Virtual and telepresence tourism merges immersive technologies for remote destination experiences. It combines VR headsets, 360° video, volumetric capture, and remotely controllable telepresence robots. High-bandwidth internet, spatial audio, and haptic feedback are crucial, with photogrammetry and LiDAR creating digital twins. Machine learning improves image quality and reduces latency.",
+        "This technology addresses overtourism, environmental impact, and accessibility barriers. It allows destinations to manage visitor capacity while generating revenue and cultural engagement. Museums, heritage sites, and natural parks can offer virtual access, preserving fragile environments and democratizing travel for diverse groups. Economic models are shifting towards subscriptions and premium virtual experiences.",
+        "Early adoption includes VR museum tours and 360° destination experiences. Telepresence robots are piloted at archaeological sites, and hotels offer virtual tours. The pandemic accelerated adoption, leading to virtual safaris and festival recreations. Future evolution points to interactive, social virtual tourism and hybrid experiences complementing physical travel."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1961-01-10",
+          "event": "Heilig files US patent 3,050,870 'Sensorama Simulator' (granted 1962-08-28). It describes apparatus that stimulates the senses to simulate an actual experience such as a ride.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://patents.google.com/patent/US3050870A/en",
+            "title": "US3050870A - Sensorama Simulator"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1962",
+          "event": "Heilig builds a working Sensorama prototype and makes five short films for it, including a ride through Brooklyn (motorcycle in some accounts). It gives a stereoscopic view, wind, vibration and smell of a real place.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Sensorama",
+            "title": "Sensorama"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "1979-03",
+          "event": "MIT Architecture Machine Group's Aspen Movie Map, a laserdisc lab system for a virtual street-level tour of a real city, had its first version operational. The filming was done in fall 1978.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Aspen_Movie_Map",
+            "title": "Aspen Movie Map"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "1997-05",
+          "event": "The tour-guide robot RHINO runs six days in the Deutsches Museum Bonn. Web users control the robot remotely and get a 'virtual telepresence' in the museum.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.cs.cmu.edu/~thrun/movies/papers/thrun.tourguide.html",
+            "title": "Experiences with an Interactive Museum Tour-Guide Robot"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2024,
+          "statement": "Travel is no longer just about going to a physical destination.",
+          "verdict": null,
+          "about": {
+            "title": "Pre-Experiencing Through Virtual Tourism",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-655"
+        }
+      ]
+    },
+    "tech:accessible-tourism-assistants-0df84470-ed7c-490d-b4b0-d6632cf43c8f": {
+      "level": 7,
+      "explainer": "accessible-tourism-assistants",
+      "explainer_text": {
+        "headline": "The assistant matches places and routes to a traveler’s needs, then reroutes when something is disrupted.",
+        "caption": "Travelers with disabilities get support from research to real-time navigation, with more independence."
+      },
+      "description": [
+        "AI tools that personalize travel planning and navigation for travelers with disabilities, integrating AI, geospatial mapping, and assistive technologies. These systems combine computer vision, NLP, and machine learning to analyze accessibility features and user needs, creating detailed maps of accessible routes and venues. They address the significant barriers faced by travelers with disabilities, offering end-to-end journey support from research to real-time navigation.",
+        "These assistants fill a critical gap in the travel industry, which has historically underserved the global population with disabilities. Traditional resources lack the granular, reliable accessibility information needed for confident travel planning. The technology provides real-time alerts for disruptions and dynamic rerouting, enhancing user independence and safety. For tourism operators, it offers a competitive advantage by enabling better preparation for guests with specific needs.",
+        "Early implementations are seen in major cities and tourism hubs, with collaborations between governments and advocacy groups. Transportation networks and booking platforms are incorporating accessibility routing and filters. The technology shows promise with augmented reality for complex environments. As awareness of inclusive tourism grows, investment is increasing, pointing towards a future where accessibility data is as fundamental as pricing and availability."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "2010-12",
+          "event": "Simon Darcy (UTS) surveyed 566 people with disabilities. He found that the type of disability and the level of support needs determine which accessibility criteria and information formats a traveler needs. This is the principle behind detailed, personalized accessibility information.",
+          "confidence": "low",
+          "source": {
+            "url": "https://opus.lib.uts.edu.au/handle/10453/13991",
+            "title": "Inherent complexity: Disability, accessible tourism and accommodation information preferences"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "2011-03",
+          "event": "Buhalis and Michopoulou drew on 16 focus groups to propose ICT with profiling and personalisation. With it, travelers with disabilities state their needs and destinations give matching accessibility information. The paper is a design study with no system test.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://staffprofiles.bournemouth.ac.uk/display/journal-article/15141",
+            "title": "Information-enabled tourism destination marketing: Addressing the accessibility market"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "2014-10",
+          "event": "UW Makeability Lab presented Tohme at UIST 2014. It combines crowdsourcing, computer vision and machine learning to find curb ramps in Google Street View scenes (1,086 scenes, four cities). The CV part alone found 67% of curb ramps.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://makeabilitylab.cs.washington.edu/media/publications/Hara_TohmeDetectingCurbRampsInGoogleStreetViewUsingCrowdsourcingComputerVisionAndMachineLearning_UIST2014.pdf",
+            "title": "Tohme: Detecting Curb Ramps in Google Street View Using Crowdsourcing, Computer Vision, and Machine Learning"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2025-09",
+          "event": "OmniAcc paper (arXiv 2509.07220, 2025-09-08) describes a prototype combining GPT-4, satellite imagery and OpenStreetMap to map wheelchair-accessible features, with personalized routing, hands-free navigation and accessibility Q&A. Crosswalk detection accuracy was 97.5%.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.arxiv.org/abs/2509.07220",
+            "title": "OmniAcc: Personalized Accessibility Assistant Using Generative AI"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2025-11-25",
+          "event": "University of Turin reported CARES, an AI-driven trip planner for autistic adults. It plans personalized itineraries from the sensory features of places. The team tested it with 14 autistic adults (IJHCS, DOI 10.1016/j.ijhcs.2025.103696).",
+          "confidence": "medium",
+          "source": {
+            "url": "https://doi.org/10.1016/j.ijhcs.2025.103696",
+            "title": "Human-centered AI for inclusive tourism: enhancing travel planning for adults with autism spectrum disorder"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2026-02-18",
+          "event": "Experience Grand Rapids launched an AI accessibility travel agent, built with Wheel the World, for travelers with disabilities in Kent County, Michigan. It answers trip-planning and accessibility questions about hotels, restaurants and attractions. It says it is the first destination to do so.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.experiencegr.com/media-articles/post/first-in-the-world-to-launch-ai-accessibility-travel-tool/",
+            "title": "Experience Grand Rapids partners with Wheel the World to help travelers with disabilities plan with confidence"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2025,
+          "statement": "Several new tools aim to use AI to help empower people with disabilities.",
+          "verdict": null,
+          "about": {
+            "title": "AI-Empowered People",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-094"
+        }
+      ]
+    },
+    "tech:synthetic-travel-data-generation-942b3de3-4a5c-478e-8b28-3fd4b0cf29a2": {
+      "level": 8,
+      "explainer": "synthetic-data",
+      "explainer_text": {
+        "headline": "A model learns the patterns in real financial data, then generates new records that belong to no customer.",
+        "caption": "Banks can train fraud detection and work with outside developers without exposing customer data."
+      },
+      "description": [
+        "Synthetic travel data generation employs advanced AI models, such as GANs and diffusion models, to create artificial datasets that replicate the statistical properties of real traveler information. This approach addresses the inherent privacy risks associated with sensitive travel data, such as booking patterns and location histories, by generating data that mirrors authentic distributions and correlations without containing any personally identifiable information.",
+        "This technology offers significant advantages for the travel industry by enabling secure data sharing for analytics and machine learning. Airlines, hotels, and travel platforms can collaborate and innovate without the privacy breaches or regulatory violations associated with using actual customer data. It facilitates more robust demand forecasting, collaborative research, and the development of new systems like recommendation engines and fraud detection, all while adhering to privacy regulations like GDPR and CCPA.",
+        "Early adoption by major booking platforms and hospitality groups demonstrates its practical value, with reported statistical fidelity rates over 90% and provable privacy guarantees. As data privacy concerns grow and regulations tighten, synthetic data generation is becoming essential for data-driven innovation and maintaining customer trust within the tourism sector."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1985-09",
+          "event": "Liew, Choi and Liew described data distortion methods that replace confidential records with data generated from the observed frequency/probability distribution, and reported that the generated data keep accurate statistics while protecting individual privacy.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://ideas.repec.org/a/bla/jamest/v36y1985i5p322-329.html",
+            "title": "Inference control mechanism for statistical database: Frequency-imposed data distortions"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1993",
+          "event": "Donald Rubin proposed fully synthetic data for privacy-preserving release of Census long-form responses.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Synthetic_data",
+            "title": "Synthetic data"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1997-11-26",
+          "event": "Federal Reserve Board built experimental simulated versions of the 1995 Survey of Consumer Finances by multiple imputation, to test Rubin's idea of releasing only simulated data.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.federalreserve.gov/Pubs/OSS/oss2/papers/expers95.pdf",
+            "title": "Multiple Imputation and Disclosure Protection: The Case of the 1995 Survey of Consumer Finances"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2009",
+          "event": "IAB generated partially synthetic datasets for the German IAB Establishment Panel, with a full synthesis process, disclosure risk evaluation and data utility results: the first implementation outside the US.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://iab.de/en/publications/publication/?id=244791",
+            "title": "Synthetic datasets for the German IAB Establishment Panel"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2010",
+          "event": "US Census Bureau released SIPP Synthetic Beta v5.0 as a public-use synthetic file, accessed by researchers outside secure Census facilities.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.census.gov/programs-surveys/sipp/guidance/sipp-synthetic-beta-data-product.html",
+            "title": "SIPP Synthetic Beta Data Product"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2022-01",
+          "event": "MOSTLY AI, founded 2017, sold its synthetic data platform to customers including the City of Vienna, Telefonica and Erste Group.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.citi.com/ventures/perspectives/pressrelease/investing-in-mostly-ai.html",
+            "title": "Citi Ventures invests in MOSTLY AI"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2015,
+          "statement": "In the wake of privacy scandals, researchers are starting to experiment with synthetic data sets to perform meaningful analyses.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Synthetic Data Sets",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2016-055"
+        },
+        {
+          "year": 2016,
+          "statement": "Synthetic Data Sets",
+          "verdict": "persisted",
+          "about": {
+            "title": "Synthetic Data Sets",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2017-062"
+        },
+        {
+          "year": 2019,
+          "statement": "Synthetic Data Sets",
+          "verdict": "faded",
+          "about": {
+            "title": "Synthetic Data Sets",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2019-168"
+        },
+        {
+          "year": 2019,
+          "statement": "Synthetic Data: innovation trigger, plateau in 5-10 years",
+          "verdict": null,
+          "about": {
+            "title": "Synthetic Data",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2019-015"
+        },
+        {
+          "year": 2021,
+          "statement": "By 2025, synthetic data will reduce personal customer data collection, avoiding 70% of privacy violation sanctions.",
+          "verdict": null,
+          "about": {
+            "title": "Synthetic data and privacy",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-strategic-predictions-2021-003"
+        },
+        {
+          "year": 2022,
+          "statement": "Some companies are starting to create and sell synthetic data to avoid these problems",
+          "verdict": null,
+          "about": {
+            "title": "Synthetic Data",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2022-009"
+        },
+        {
+          "year": 2023,
+          "statement": "Artificially generated (or synthetic) data can convincingly represent patient data sets for use in research, training, or other applications.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Synthetic Health Data",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-139"
+        },
+        {
+          "year": 2024,
+          "statement": "Synthetic health data is artificially generated health data that mimics real data properties without privacy risks.",
+          "verdict": null,
+          "about": {
+            "title": "Synthetic Health Data",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-572"
+        },
+        {
+          "year": 2025,
+          "statement": "Those with access to fresh information—real-time user interactions, proprietary business data, breaking research— have the advantage.",
+          "verdict": null,
+          "about": {
+            "title": "Synthetic data for AI training",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tech-trends-2026-007"
+        },
+        {
+          "year": 2025,
+          "statement": "Synthetic health data offers a privacy-preserving alternative to real-world patient data, enabling AI model training, clinical research, and health care innovations without compromising confidentiality.",
+          "verdict": null,
+          "about": {
+            "title": "Synthetic Health Data",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-567"
         }
       ]
     }
