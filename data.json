@@ -53,6 +53,12 @@
   },
   "symbol": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-1 -1 14 14\" fill=\"#ffffff\" data-forma=\"1\"><style>\n    @media(prefers-reduced-motion:no-preference){\n      svg[data-forma] > g > path{animation:spawn .64s cubic-bezier(.36,.05,.16,1) both}\n      svg[data-forma] > g > circle{animation:seed .74s ease both}\n      \n    }\n    @keyframes spawn{0%,12%{clip-path:circle(0% at var(--x) var(--y))}100%{clip-path:circle(125% at var(--x) var(--y))}}\n    @keyframes seed{0%,85%,100%{opacity:0}12%,45%{opacity:1}}\n    \n  </style><g transform=\"rotate(0 6 6)\"><circle cx=\"3.125\" cy=\"6.5\" r=\".32\" opacity=\"0\" style=\"animation-delay:0ms\"/><path data-seed=\"3.125 6.5\" style=\"--x:29.464285714285715%;--y:53.57142857142857%;animation-delay:0ms\" d=\"M2.25 0.5H4V6.5H2.25Z\"/></g><g transform=\"rotate(0 6 6)\"><circle cx=\"8.875\" cy=\"6.5\" r=\".32\" opacity=\"0\" style=\"animation-delay:85ms\"/><path data-seed=\"8.875 6.5\" style=\"--x:70.53571428571429%;--y:53.57142857142857%;animation-delay:85ms\" d=\"M8 0.5H9.75V6.5H8Z\"/></g><g transform=\"rotate(0 6 6)\"><circle cx=\"6\" cy=\"4.5\" r=\".32\" opacity=\"0\" style=\"animation-delay:170ms\"/><path data-seed=\"6 4.5\" style=\"--x:50%;--y:39.285714285714285%;animation-delay:170ms\" d=\"M4 1.25Q6 5.5 8 1.25V3Q6 7 4 3Z\"/></g><g transform=\"rotate(0 6 6)\"><circle cx=\"6\" cy=\"8\" r=\".32\" opacity=\"0\" style=\"animation-delay:255ms\"/><path data-seed=\"6 8\" style=\"--x:50%;--y:64.28571428571429%;animation-delay:255ms\" d=\"M0 7.25H12V8.75H0Z\"/></g><g transform=\"rotate(0 6 6)\"><circle cx=\"6\" cy=\"11\" r=\".32\" opacity=\"0\" style=\"animation-delay:340ms\"/><path data-seed=\"6 11\" style=\"--x:50%;--y:85.71428571428571%;animation-delay:340ms\" d=\"M0 10.25Q3 9 6 10.25Q9 11.5 12 10.25V11.5Q9 12.75 6 11.5Q3 10.25 0 11.5Z\"/></g></svg>",
   "translations": {
+    "en": {
+      "Comissão Europeia e EIC lançam concurso de 50 milhões para descarbonização urbana": "European Commission and EIC launch €50 million call for urban decarbonisation",
+      "A Missão Cidades e o Conselho Europeu de Inovação abriram um desafio de 50 milhões de euros para startups e PME. Os candidatos são incentivados a obter uma carta de intenções de uma cidade da Missão.": "The Cities Mission and the European Innovation Council have opened a €50 million challenge for startups and SMEs. Applicants are encouraged to get a letter of intent from a Mission city.",
+      "Lisboa, cidade da Missão, pode receber pedidos de cartas de intenção de startups com soluções de energia, edifícios e transportes públicos, ligando-as ao seu contrato climático para 2030.": "Lisbon, a Mission city, can receive requests for letters of intent from startups with solutions in energy, buildings and public transport, linking them to its climate contract for 2030.",
+      "Startups candidatas ao concurso podem pedir a Lisboa cartas de intenção para testar soluções na cidade.": "Startups applying to the call can ask Lisbon for letters of intent to test solutions in the city."
+    },
     "pt": {
       "The municipality of Lisbon runs the city's public services through municipal directorates, municipal companies and twenty-four parish councils. It operates open data, flood drainage, public housing, transit and innovation platforms across the Portuguese capital. This map links outside changes to the parts of the municipality they touch. It is an independent map from public pages. The municipality did not make it or check it.": "O município de Lisboa gere os serviços públicos da cidade através de direções municipais, empresas municipais e vinte e quatro juntas de freguesia. Opera plataformas de dados abertos, drenagem de cheias, habitação pública, transportes e inovação na capital portuguesa. Este mapa liga mudanças externas às partes do município que elas afetam. É um mapa independente elaborado a partir de páginas públicas. O município não o elaborou nem o validou.",
       "Housing pressure remains acute as asking rents jumped 76% in five years and deregistered Alojamento Local units have not returned to long-term leases, pushing the city to expand GEBALIS and traditional-neighbourhood programmes.": "A pressão habitacional mantém-se aguda com as rendas pedidas a subir 76% em cinco anos e os alojamentos locais cancelados sem regressar ao arrendamento de longa duração, levando a cidade a reforçar a GEBALIS e programas nos bairros históricos.",
@@ -6308,6 +6314,31 @@
         }
       ]
     },
+    "tech:closed-loop-water-recycling-systems-98efcbf1-dc4e-411f-8795-b75dd7f937e6": {
+      "level": 7,
+      "explainer": "closed-loop-water-recycling-systems",
+      "explainer_text": {
+        "headline": "Membranes clean used process water so it goes back to work, again and again.",
+        "caption": "Ultrafiltration and reverse osmosis help these circuits recover over 90% of process water, which cuts the need for fresh intake."
+      },
+      "description": [
+        "Industrial water circuits that recover and reuse over 90% of process water are fundamentally altering water management in mining and heavy industry. These systems integrate advanced treatment technologies like ultrafiltration and reverse osmosis to create continuous water loops, significantly reducing the need for freshwater intake. Real-time monitoring and automated adjustments ensure recycled water quality meets operational demands, from ore processing to dust suppression.",
+        "The increasing scarcity of water, coupled with stricter regulations and community concerns, makes traditional linear water systems unsustainable. Closed-loop systems decouple production from freshwater availability, mitigating risks associated with discharge permits and water price volatility. This technology is crucial for extending mine life in water-stressed regions and securing social license to operate.",
+        "Deployments in regions like the Atacama Desert and Australia's interior demonstrate significant freshwater consumption reductions of 60-85%. These systems are vital for copper and lithium extraction, where complex wastewater streams are common. Integration with emerging technologies for brine concentration and metal recovery further enhances their value, shifting them from an environmental measure to an operational necessity."
+      ],
+      "history": [
+        {
+          "level": 7,
+          "reached_on": "2004",
+          "event": "eMalahleni pilot plant (4.5 m3/h, UF plus RO with precipitation) treated mine water at operating South African coal mines.",
+          "confidence": "low",
+          "source": {
+            "url": "https://mineclosure.gtk.fi/emalahleni-water-treatment-plant/",
+            "title": "eMalahleni water treatment plant"
+          }
+        }
+      ]
+    },
     "tech:cyber-physical-security-platform-50910500-d0b5-4fc4-b33f-38a82c8c9b70": {
       "level": 9,
       "explainer": "cyber-physical-security-platform",
@@ -7132,153 +7163,6 @@
         }
       ]
     },
-    "tech:urban-digital-twin-platforms-636fd484-5433-4a50-894b-cad8cf1e8750": {
-      "level": 7,
-      "explainer": "urban-digital-twins",
-      "explainer_text": {
-        "headline": "A city model fed by live sensor data can try a change before the city does.",
-        "caption": "Planners can simulate a flood or a new transit line before anything physical is built."
-      },
-      "description": [
-        "Urban digital twins combine GIS, IoT sensors and simulation to build dynamic 3D replicas of cities or districts. Unlike static architectural models, BIM, static maps and traditional planning models, they continuously ingest live data.",
-        "Planners can use twins to simulate scenarios such as new transit lines, traffic effects and evacuation before building. For climate adaptation, twins can model flooding and urban heat under different scenarios. Urban data and decisions are fragmented across agencies working in silos, and twins provide a common operating picture. Intuitive visualizations support public engagement and inclusive planning.",
-        "As of July 2025, early implementations existed in several municipalities, for uses from construction coordination to energy grid optimization. As of December 2025, adoption is still limited, and the EU Smart Cities Marketplace report states that few EU Smart City projects have integrated digital twins. The report advises phased pilots."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1991",
-          "event": "David Gelernter (Yale) describes the 'mirror world', a software model of real human environments and their workings, the principle behind the digital twin.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Mirror_world",
-            "title": "Mirror world"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1991-10-01",
-          "event": "Gelernter's book Mirror Worlds formulates the application: constantly updated computer models of institutions and cities, fed by continuous data streams, that citizens can visit.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://kirkusreviews.com/book-reviews/david-gelernter/mirror-worlds/print",
-            "title": "Mirror Worlds by David Gelernter (review)"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "2006-09-10",
-          "event": "MIT SENSEable City Lab shows Real Time Rome at the Venice Biennale: live data from cell phones and GPS on buses and taxis mapped onto the city to show how Rome works in real time.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://news.mit.edu/2006/realtime-rome",
-            "title": "Real Time Rome"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2017-03-28",
-          "event": "Virtual Singapore (NRF, SLA, GovTech on Dassault 3DEXPERIENCity) has modelled Yuhua and Teck Ghee; government, academic and private experts run experiments and simulations on the data-rich 3D model before agency roll-out.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.tech.gov.sg/technews/5-things-to-know-about-virtual-singapore/",
-            "title": "5 things to know about Virtual Singapore"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2021-09-27",
-          "event": "ORNL and NREL partner with the City of Chattanooga on a digital twin that tracks and emulates traffic in real time from live camera, radar and E-911 feeds, used to retime signals on Shallowford Road.",
-          "confidence": "low",
-          "source": {
-            "url": "https://www.ornl.gov/news/clearing-congestion-ornl-computing-researchers-help-unclog-traffic-jams",
-            "title": "Clearing congestion: ORNL computing researchers help unclog traffic jams"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2017,
-          "statement": "Digital Twin: phase not stated, plateau in 5-10 years",
-          "verdict": null,
-          "about": {
-            "title": "Digital Twin",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2017-009"
-        },
-        {
-          "year": 2018,
-          "statement": "Digital Twin: phase not stated, plateau in 5-10 years",
-          "verdict": null,
-          "about": {
-            "title": "Digital Twin",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2018-013"
-        },
-        {
-          "year": 2020,
-          "statement": "That scale may not happen in the next 18 to 24 months, but the digital twins trend will evolve and grow for years to come.",
-          "verdict": "faded",
-          "about": {
-            "title": "Digital Twin",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tech-trends-2020-003"
-        },
-        {
-          "year": 2021,
-          "statement": "As leaders thread technology through all aspects of the business, the valuable troves of data generated are being used to build massive networks of intelligent digital twins.",
-          "verdict": "faded",
-          "about": {
-            "title": "Digital Twin",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/accenture-tech-vision-2021-002"
-        },
-        {
-          "year": 2021,
-          "statement": "Digital twins are virtual representations of real-world environments, products, or assets for a variety of purposes.",
-          "verdict": "renamed",
-          "about": {
-            "title": "Digital Twin",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-010"
-        },
-        {
-          "year": 2021,
-          "statement": "Cities are using digital twins of themselves to model the interplay of real-world infrastructure, topography, movement, and population.",
-          "verdict": "faded",
-          "about": {
-            "title": "City-Scale Digital Twins",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-267"
-        },
-        {
-          "year": 2024,
-          "statement": "True-to-reality digital twins are revolutionizing industries from autonomous vehicles to smart cities by enabling virtual testing and optimization of complex real-world systems.",
-          "verdict": null,
-          "about": {
-            "title": "Industrial True-to-Reality Simulations and Digital Twins",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-145"
-        },
-        {
-          "year": 2025,
-          "statement": "Digital twins are replicas of physical structures that evolve alongside their realworld counterparts, thanks to continuous input from sensors and other technologies, making them invaluable for predictive maintenance and planning.",
-          "verdict": null,
-          "about": {
-            "title": "Digital Twin Predictive Planning",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-513"
-        }
-      ]
-    },
     "tech:synthetic-travel-data-generation-942b3de3-4a5c-478e-8b28-3fd4b0cf29a2": {
       "level": 8,
       "explainer": "synthetic-data",
@@ -7456,6 +7340,153 @@
         }
       ]
     },
+    "tech:urban-digital-twin-platforms-636fd484-5433-4a50-894b-cad8cf1e8750": {
+      "level": 7,
+      "explainer": "urban-digital-twins",
+      "explainer_text": {
+        "headline": "A city model fed by live sensor data can try a change before the city does.",
+        "caption": "Planners can simulate a flood or a new transit line before anything physical is built."
+      },
+      "description": [
+        "Urban digital twins combine GIS, IoT sensors and simulation to build dynamic 3D replicas of cities or districts. Unlike static architectural models, BIM, static maps and traditional planning models, they continuously ingest live data.",
+        "Planners can use twins to simulate scenarios such as new transit lines, traffic effects and evacuation before building. For climate adaptation, twins can model flooding and urban heat under different scenarios. Urban data and decisions are fragmented across agencies working in silos, and twins provide a common operating picture. Intuitive visualizations support public engagement and inclusive planning.",
+        "As of July 2025, early implementations existed in several municipalities, for uses from construction coordination to energy grid optimization. As of December 2025, adoption is still limited, and the EU Smart Cities Marketplace report states that few EU Smart City projects have integrated digital twins. The report advises phased pilots."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1991",
+          "event": "David Gelernter (Yale) describes the 'mirror world', a software model of real human environments and their workings, the principle behind the digital twin.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Mirror_world",
+            "title": "Mirror world"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1991-10-01",
+          "event": "Gelernter's book Mirror Worlds formulates the application: constantly updated computer models of institutions and cities, fed by continuous data streams, that citizens can visit.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://kirkusreviews.com/book-reviews/david-gelernter/mirror-worlds/print",
+            "title": "Mirror Worlds by David Gelernter (review)"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "2006-09-10",
+          "event": "MIT SENSEable City Lab shows Real Time Rome at the Venice Biennale: live data from cell phones and GPS on buses and taxis mapped onto the city to show how Rome works in real time.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://news.mit.edu/2006/realtime-rome",
+            "title": "Real Time Rome"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2017-03-28",
+          "event": "Virtual Singapore (NRF, SLA, GovTech on Dassault 3DEXPERIENCity) has modelled Yuhua and Teck Ghee; government, academic and private experts run experiments and simulations on the data-rich 3D model before agency roll-out.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.tech.gov.sg/technews/5-things-to-know-about-virtual-singapore/",
+            "title": "5 things to know about Virtual Singapore"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2021-09-27",
+          "event": "ORNL and NREL partner with the City of Chattanooga on a digital twin that tracks and emulates traffic in real time from live camera, radar and E-911 feeds, used to retime signals on Shallowford Road.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.ornl.gov/news/clearing-congestion-ornl-computing-researchers-help-unclog-traffic-jams",
+            "title": "Clearing congestion: ORNL computing researchers help unclog traffic jams"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2017,
+          "statement": "Digital Twin: phase not stated, plateau in 5-10 years",
+          "verdict": null,
+          "about": {
+            "title": "Digital Twin",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2017-009"
+        },
+        {
+          "year": 2018,
+          "statement": "Digital Twin: phase not stated, plateau in 5-10 years",
+          "verdict": null,
+          "about": {
+            "title": "Digital Twin",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2018-013"
+        },
+        {
+          "year": 2020,
+          "statement": "That scale may not happen in the next 18 to 24 months, but the digital twins trend will evolve and grow for years to come.",
+          "verdict": "faded",
+          "about": {
+            "title": "Digital Twin",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tech-trends-2020-003"
+        },
+        {
+          "year": 2021,
+          "statement": "As leaders thread technology through all aspects of the business, the valuable troves of data generated are being used to build massive networks of intelligent digital twins.",
+          "verdict": "faded",
+          "about": {
+            "title": "Digital Twin",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/accenture-tech-vision-2021-002"
+        },
+        {
+          "year": 2021,
+          "statement": "Digital twins are virtual representations of real-world environments, products, or assets for a variety of purposes.",
+          "verdict": "renamed",
+          "about": {
+            "title": "Digital Twin",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-010"
+        },
+        {
+          "year": 2021,
+          "statement": "Cities are using digital twins of themselves to model the interplay of real-world infrastructure, topography, movement, and population.",
+          "verdict": "faded",
+          "about": {
+            "title": "City-Scale Digital Twins",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-267"
+        },
+        {
+          "year": 2024,
+          "statement": "True-to-reality digital twins are revolutionizing industries from autonomous vehicles to smart cities by enabling virtual testing and optimization of complex real-world systems.",
+          "verdict": null,
+          "about": {
+            "title": "Industrial True-to-Reality Simulations and Digital Twins",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-145"
+        },
+        {
+          "year": 2025,
+          "statement": "Digital twins are replicas of physical structures that evolve alongside their realworld counterparts, thanks to continuous input from sensors and other technologies, making them invaluable for predictive maintenance and planning.",
+          "verdict": null,
+          "about": {
+            "title": "Digital Twin Predictive Planning",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-513"
+        }
+      ]
+    },
     "tech:solar-car-park-canopies-fd55f167-a273-4e1f-ae83-73eba26ef523": {
       "level": 9,
       "explainer": "solar-car-park-canopies",
@@ -7487,31 +7518,6 @@
           "source": {
             "url": "https://www.pv-tech.org/gtm_report_record_year_predicted_for_us_solar_carport_market/",
             "title": "GTM Report: Record year predicted for US solar carport market"
-          }
-        }
-      ]
-    },
-    "tech:closed-loop-water-recycling-systems-98efcbf1-dc4e-411f-8795-b75dd7f937e6": {
-      "level": 7,
-      "explainer": "closed-loop-water-recycling-systems",
-      "explainer_text": {
-        "headline": "Membranes clean used process water so it goes back to work, again and again.",
-        "caption": "Ultrafiltration and reverse osmosis help these circuits recover over 90% of process water, which cuts the need for fresh intake."
-      },
-      "description": [
-        "Industrial water circuits that recover and reuse over 90% of process water are fundamentally altering water management in mining and heavy industry. These systems integrate advanced treatment technologies like ultrafiltration and reverse osmosis to create continuous water loops, significantly reducing the need for freshwater intake. Real-time monitoring and automated adjustments ensure recycled water quality meets operational demands, from ore processing to dust suppression.",
-        "The increasing scarcity of water, coupled with stricter regulations and community concerns, makes traditional linear water systems unsustainable. Closed-loop systems decouple production from freshwater availability, mitigating risks associated with discharge permits and water price volatility. This technology is crucial for extending mine life in water-stressed regions and securing social license to operate.",
-        "Deployments in regions like the Atacama Desert and Australia's interior demonstrate significant freshwater consumption reductions of 60-85%. These systems are vital for copper and lithium extraction, where complex wastewater streams are common. Integration with emerging technologies for brine concentration and metal recovery further enhances their value, shifting them from an environmental measure to an operational necessity."
-      ],
-      "history": [
-        {
-          "level": 7,
-          "reached_on": "2004",
-          "event": "eMalahleni pilot plant (4.5 m3/h, UF plus RO with precipitation) treated mine water at operating South African coal mines.",
-          "confidence": "low",
-          "source": {
-            "url": "https://mineclosure.gtk.fi/emalahleni-water-treatment-plant/",
-            "title": "eMalahleni water treatment plant"
           }
         }
       ]
