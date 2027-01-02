@@ -2752,6 +2752,11 @@
         {
           "node_id": "lis-cap-digital-cyber",
           "kind": "augments"
+        },
+        {
+          "node_id": "lis-cap-digital-cyber",
+          "kind": "implemented_by",
+          "note": "Operational cybersecurity and critical-infrastructure protection controls."
         }
       ],
       "last_scanned_at": null,
@@ -3026,6 +3031,16 @@
         {
           "node_id": "lis-off-carris",
           "kind": "augments"
+        },
+        {
+          "node_id": "lis-off-gira",
+          "kind": "implemented_by",
+          "note": "Integrated multimodal transit ticketing, routing, and mobility app layer."
+        },
+        {
+          "node_id": "lis-chn-navegante",
+          "kind": "implemented_by",
+          "note": "Integrated multimodal transit ticketing, routing, and mobility app layer."
         }
       ],
       "last_scanned_at": null,
@@ -3228,6 +3243,11 @@
         {
           "node_id": "lis-cap-climate-resilience",
           "kind": "augments"
+        },
+        {
+          "node_id": "lis-res-pgdl-tunnels",
+          "kind": "implemented_by",
+          "note": "Subsurface stormwater retention, drainage tunnels, and urban flood-defense infrastructure."
         }
       ],
       "last_scanned_at": null,
@@ -4415,7 +4435,7 @@
       "added_at": "2026-12-26"
     }
   ],
-  "built_at": "2026-12-31T18:29:02.827Z",
+  "built_at": "2027-01-01T13:20:03.504Z",
   "implications": [
     {
       "id": "imp-20260228-unicorn-factory-ft-24th",
@@ -5048,7 +5068,7 @@
   "audit": [],
   "gaps": {
     "org_id": "org:portugal-lisbon",
-    "checked_at": "2026-12-31T18:29:02.766Z",
+    "checked_at": "2027-01-01T13:20:03.452Z",
     "gaps": [
       {
         "kind": "stale_high_relevance_tech",
@@ -5858,12 +5878,12 @@
         },
         {
           "level": 8,
-          "reached_on": "2016-05",
-          "event": "Navya's Arma driverless shuttle was sold to and used by a customer: EDF replaced a diesel bus with an Arma at the Civaux nuclear plant, and the Arma was offered for sale.",
-          "confidence": "medium",
+          "reached_on": "2014-01-06",
+          "event": "Induct launched Navia, an electric driverless shuttle, in the United States and announced it as commercially available.",
+          "confidence": "high",
           "source": {
-            "url": "https://cleantechnica.com/2016/05/16/first-autonomous-electric-vehicle-hits-the-road/",
-            "title": "First Autonomous Electric Vehicle Hits The Road"
+            "url": "https://prnewswire.com/news-releases/induct-launches-navia-the-first-100-percent-electric-self-driving-shuttle-in-the-us-238980311.html",
+            "title": "Induct launches Navia, the first 100 percent electric self-driving shuttle in the US"
           }
         }
       ],
@@ -6817,134 +6837,6 @@
         }
       ]
     },
-    "tech:climate-adaptive-infrastructure-3b32ed53-f7ec-4bd5-a1e4-5f18d39f7434": {
-      "level": 7,
-      "explainer": "climate-adaptive-infrastructure",
-      "explainer_text": {
-        "headline": "A passive roof coating sends heat back to the sky, so a building cools without external power.",
-        "caption": "Combined with phase-change materials and reflective membranes, such coatings can lower building and street temperatures by up to 10°C."
-      },
-      "description": [
-        "A prototype works in real conditions.",
-        "No record yet: Cost, Rules, Adoption, Fiction, Dependencies.",
-        "Roof coatings use passive radiative cooling, which sends heat back to the sky, while reflective membranes and heat-absorbing phase-change materials add to the effect. Against floods, porous pavements and planted drainage channels called bioswales take in heavy rain. Floating structures and amphibious foundations let buildings rise with the water.",
-        "The aim is to keep places cool and usable through heat and flooding with less reliance on powered equipment. Sensors on bridges and levees can also track heat expansion and the washing away of soil around foundations, so repairs happen before failure."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1967",
-          "event": "Félix Trombe hypothesized passive daytime radiative cooling through the atmospheric infrared window.",
-          "confidence": "low",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Passive_daytime_radiative_cooling",
-            "title": "Passive daytime radiative cooling"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1967-03-21",
-          "event": "Felix Trombe's patent (filed 1965-10-14) describes radiating devices for air conditioning of buildings, with roof-mounted and north-side radiators.",
-          "confidence": "low",
-          "source": {
-            "url": "https://patents.google.com/patent/US3310102A/en",
-            "title": "Devices for lowering the temperature of a body by heat radiation therefrom (US 3,310,102)"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1972",
-          "event": "Franklin Institute Research Laboratories, for the US EPA, reported lab tests of porous asphalt concrete for urban runoff control.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://agris.fao.org/search/en/records/65dde83d4c5aef494fd708a7",
-            "title": "Investigation of porous pavements for urban runoff control"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "1980-11",
-          "event": "Lawrence Berkeley Laboratory built a radiative cooling test facility and tested two prototype radiator surfaces (aluminized PVF and white paint under polyethylene windscreens).",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.osti.gov/biblio/6541558",
-            "title": "Radiative cooling test facility and performance evaluation of 4-MIL aluminized polyvinyl fluoride and white-paint surfaces"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "1991",
-          "event": "Lawrence Berkeley Laboratory began monitoring high-albedo roof coatings on one house and two school bungalows in Sacramento (summers 1991 and 1992), measuring cooling energy and peak power savings.",
-          "confidence": "high",
-          "source": {
-            "url": "https://eta-publications.lbl.gov/bibcite/export/bibtex/bibcite_reference/25693",
-            "title": "Peak power and cooling energy savings of high-albedo roofs (Energy and Buildings 25, 1997)"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2007",
-          "event": "The Buoyant Foundation Project's first amphibious retrofit prototype, a shotgun-style house in New Orleans, floated in a flood test with water pumped from the nearby river.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.greenmatters.com/home/2018/01/04/ML8rn/engineers-have-developed-a-system-to-make-houses-float-during-flooding",
-            "title": "Engineers Have Developed a System to Make Houses Float During Flooding"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2019-12",
-          "event": "Grocery Outlet installed SkyCool radiative cooling panels on its Stockton, California store roof (Lime Energy financed); refrigeration energy use fell 15%. SkyCool had signed several paying California customers from 2017 to 2019.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.popsci.com/science/modern-air-conditioning-obsolete/",
-            "title": "This California company wants to make modern AC obsolete"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2024,
-          "statement": "New practices and technologies are helping us plan for future climate change and crises.",
-          "verdict": null,
-          "about": {
-            "title": "Resilient Design",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-500"
-        },
-        {
-          "year": 2025,
-          "statement": "Cities are integrating floating infrastructure, climate-adaptive transit, and resource-efficient developments to enhance resilience and sustainability.",
-          "verdict": null,
-          "about": {
-            "title": "Hybrid Urban Systems",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-369"
-        },
-        {
-          "year": 2025,
-          "statement": "Cities are deploying AI, ecological modeling, and green infrastructure to mitigate rising urban temperatures and enhance climate resilience.",
-          "verdict": null,
-          "about": {
-            "title": "Cooling & Green Infrastructure",
-            "relation": "broader"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-370"
-        },
-        {
-          "year": 2025,
-          "statement": "The rise of resilient design in response to climate change, disease, and humanitarian disasters is transforming the built environment.",
-          "verdict": null,
-          "about": {
-            "title": "Resilient Design",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-501"
-        }
-      ]
-    },
     "tech:closed-loop-water-recycling-systems-98efcbf1-dc4e-411f-8795-b75dd7f937e6": {
       "level": 7,
       "explainer": "closed-loop-water-recycling-systems",
@@ -7076,6 +6968,48 @@
         "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "A daytime radiative cooling surface first reflects most of the sunlight that hits it. It also gives off heat as infrared light at wavelengths that pass through the atmosphere into space. When this loss exceeds the absorbed sunlight, the surface drops below air temperature in full sun without using electricity.",
         "On buildings, the aim is to reduce the need for air conditioning, going further than cool roofs that only reflect more sunlight. The same effect works against the building in cold weather, where rejecting the sun's warmth raises the need for heating."
+      ],
+      "history": [
+        {
+          "level": 3,
+          "reached_on": "2014-11-26",
+          "event": "Stanford engineers reported a prototype multilayer mirror coating that stayed cooler than the surrounding air in daytime sunlight.",
+          "confidence": "high",
+          "source": {
+            "url": "https://engineering.stanford.edu/news/stanford-engineers-invent-high-tech-mirror-beam-heat-away-buildings-space",
+            "title": "Stanford engineers invent high-tech mirror to beam heat away from buildings into space"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2015-05-28",
+          "event": "University of Technology Sydney researchers reported a polymer and silver roof surface that stayed below air temperature in summer sun on top of a university building.",
+          "confidence": "high",
+          "source": {
+            "url": "https://phys.org/news/2015-05-super-cool-roof-solution-hot.amp",
+            "title": "A super cool roof solution to being hot in the city"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2019",
+          "event": "SkyCool Systems' rooftop panels ran on the refrigeration system of a Grocery Outlet store in Stockton, California, cutting its energy use.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.popsci.com/science/modern-air-conditioning-obsolete/",
+            "title": "This California company wants to make modern AC obsolete"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2019-06-11",
+          "event": "At its Japan launch event, Radi-Cool said it had already started selling its radiative cooling products in Singapore, Malaysia and China.",
+          "confidence": "high",
+          "source": {
+            "url": "https://car.watch.impress.co.jp/docs/news/1189798.html",
+            "title": "ラディ クール ジャパン、クルマへの応用も可能な「Radi-Cool放射冷却技術」発表会"
+          }
+        }
       ]
     },
     "tech:decentralised-energy-grid-ceb674e7-6570-422a-a26d-8581f39fb9aa": {
@@ -7231,6 +7165,48 @@
         "No record yet: Cost, Rules, Adoption, Fiction, Dependencies.",
         "InSAR compares radar images of one place, taken at different times from the same position in orbit. A change in the phase of the returned signal shows how far a surface moved toward or away from the satellite. Processing a long series of images picks out stable reflecting points and tracks each one over years.",
         "Authorities can use it to map subsidence and landslides and to watch dams, bridges, railways and buildings across large areas. The radar measures movement only along its line of sight, so it is less sensitive to north-south motion."
+      ],
+      "history": [
+        {
+          "level": 3,
+          "reached_on": "1990-01-26",
+          "event": "JPL researchers filed a patent reporting that repeat Seasat radar images of California's Imperial Valley revealed small surface height changes, attributed to swelling clays and checked against irrigation records.",
+          "confidence": "high",
+          "source": {
+            "url": "https://patents.google.com/patent/US4975704",
+            "title": "US4975704A: Method for detecting surface motions and mapping small terrestrial or planetary surface deformations with synthetic aperture radar"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "1997",
+          "event": "Massonnet, Holzer and Vadon used ERS-1 interferometry to map subsidence at the East Mesa geothermal field in California, in agreement with sparse levelling data.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.usgs.gov/publications/land-subsidence-caused-east-mesa-geothermal-field-california-observed-using-sar",
+            "title": "Land subsidence caused by the East Mesa geothermal field, California, observed using SAR interferometry"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "1998",
+          "event": "A USGS-led team produced satellite radar maps of land subsidence across the Antelope Valley groundwater basin in California and tested them against borehole extensometer data.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.usgs.gov/publications/detection-aquifer-system-compaction-and-land-subsidence-using-interferometric",
+            "title": "Detection of aquifer system compaction and land subsidence using interferometric synthetic aperture radar, Antelope Valley, Mojave Desert, California"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2000",
+          "event": "Tele-Rilevamento Europa (TRE) was set up in Milan as a Politecnico di Milano spin-off to sell the PSInSAR ground motion measurement technique.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://eomag.eu/tre-15-years-of-expertise-in-insar-technology/",
+            "title": "TRE: 15 years of expertise in InSAR technology"
+          }
+        }
       ]
     },
     "tech:micromobility-29dda8e2-53c0-4b29-a21e-0e62d9add147": {
@@ -7776,12 +7752,12 @@
         },
         {
           "level": 3,
-          "reached_on": "2006-09-10",
-          "event": "MIT SENSEable City Lab shows Real Time Rome at the Venice Biennale: live data from cell phones and GPS on buses and taxis mapped onto the city to show how Rome works in real time.",
+          "reached_on": "2004",
+          "event": "Kyoto University researchers linked a vision sensor network on a Kyoto Station platform to a 3D virtual station built on their FreeWalk simulator, so that virtual figures followed the movements of real passengers.",
           "confidence": "medium",
           "source": {
-            "url": "https://news.mit.edu/2006/realtime-rome",
-            "title": "Real Time Rome"
+            "url": "https://langrid.github.io/crest-digitalcity/research/kyotosta/index.html",
+            "title": "Digital City project research page on trans-space communication at Kyoto Station (citing Transcendent Communication, CHI 2004)"
           }
         },
         {
@@ -8180,12 +8156,12 @@
         },
         {
           "level": 3,
-          "reached_on": "2006-09-10",
-          "event": "MIT SENSEable City Lab shows Real Time Rome at the Venice Biennale: live data from cell phones and GPS on buses and taxis mapped onto the city to show how Rome works in real time.",
+          "reached_on": "2004",
+          "event": "Kyoto University researchers linked a vision sensor network on a Kyoto Station platform to a 3D virtual station built on their FreeWalk simulator, so that virtual figures followed the movements of real passengers.",
           "confidence": "medium",
           "source": {
-            "url": "https://news.mit.edu/2006/realtime-rome",
-            "title": "Real Time Rome"
+            "url": "https://langrid.github.io/crest-digitalcity/research/kyotosta/index.html",
+            "title": "Digital City project research page on trans-space communication at Kyoto Station (citing Transcendent Communication, CHI 2004)"
           }
         },
         {
@@ -8291,10 +8267,17 @@
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-513"
         }
       ]
+    },
+    "tech:climate-adaptive-infrastructure-3b32ed53-f7ec-4bd5-a1e4-5f18d39f7434": {
+      "explainer": "climate-adaptive-infrastructure",
+      "explainer_text": {
+        "headline": "A passive roof coating sends heat back to the sky, so a building cools without external power.",
+        "caption": "Combined with phase-change materials and reflective membranes, such coatings can lower building and street temperatures by up to 10°C."
+      }
     }
   },
   "compare_finding": {
-    "text": "Vienna, Paris and Tokyo have more overnight stays and fewer new homes per resident than in 2019.",
+    "text": "New York has 4.6% fewer overnight stays per resident than in 2019, Tokyo 34% more.",
     "line": "Overnight stays per resident",
     "since": 2019,
     "share": false,
